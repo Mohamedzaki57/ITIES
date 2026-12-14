@@ -1,0 +1,12 @@
+module SmartHome
+export 254.254
+typeinfo appSmartHome.qmltypes
+prefer :/qt/qml/SmartHome/
+Main 254.0 Main.qml
+LeftBar 254.0 LeftBar.qml
+SmartMain 254.0 SmartMain.qml
+TopBar 254.0 TopBar.qml
+BottomBar 254.0 BottomBar.qml
+CenRec 254.0 CenRec.qml
+depends QtQuick
+

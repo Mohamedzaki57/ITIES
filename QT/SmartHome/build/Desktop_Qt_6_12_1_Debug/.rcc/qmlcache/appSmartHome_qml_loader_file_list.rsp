@@ -1,0 +1,12 @@
+--resource
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_SmartHome.qrc
+--resource
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appSmartHome_raw_qml_0.qrc
+--resource
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appSmartHome_raw_res_0.qrc
+/qt/qml/SmartHome/Main.qml
+/qt/qml/SmartHome/LeftBar.qml
+/qt/qml/SmartHome/SmartMain.qml
+/qt/qml/SmartHome/TopBar.qml
+/qt/qml/SmartHome/BottomBar.qml
+/qt/qml/SmartHome/CenRec.qml

@@ -1,0 +1,15 @@
+-rootPath
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome
+-cmake-output
+-output-file
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/.qt/qml_imports/appSmartHome_build.cmake
+-importPath
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug
+-importPath
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/SmartHome
+-importPath
+/home/mohamedzaki/Qt/6.12.1/gcc_64/qml
+-qrcFiles
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_SmartHome.qrc
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appSmartHome_raw_qml_0.qrc
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appSmartHome_raw_res_0.qrc

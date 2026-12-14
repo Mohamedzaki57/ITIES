@@ -1,0 +1,30 @@
+<RCC>
+  <qresource prefix="/qt/qml/SmartHome/">
+    <file alias="icons/airpods-pro-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/airpods-pro-svgrepo-com.svg</file>
+    <file alias="icons/airpods-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/airpods-svgrepo-com.svg</file>
+    <file alias="icons/camera-svgrepo-com (1).svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/camera-svgrepo-com (1).svg</file>
+    <file alias="icons/day-sunny-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/day-sunny-svgrepo-com.svg</file>
+    <file alias="icons/down.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/down.svg</file>
+    <file alias="icons/home.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/home.svg</file>
+    <file alias="icons/instagram-1-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/instagram-1-svgrepo-com.svg</file>
+    <file alias="icons/layers.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/layers.svg</file>
+    <file alias="icons/light.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/light.svg</file>
+    <file alias="icons/media-playback-start-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/media-playback-start-svgrepo-com.svg</file>
+    <file alias="icons/minus-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/minus-svgrepo-com.svg</file>
+    <file alias="icons/night-light-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/night-light-svgrepo-com.svg</file>
+    <file alias="icons/night-sleeping-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/night-sleeping-svgrepo-com.svg</file>
+    <file alias="icons/night-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/night-svgrepo-com.svg</file>
+    <file alias="icons/notification-3-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/notification-3-svgrepo-com.svg</file>
+    <file alias="icons/pause-1006-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/pause-1006-svgrepo-com.svg</file>
+    <file alias="icons/plus-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/plus-svgrepo-com.svg</file>
+    <file alias="icons/power-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/power-svgrepo-com.svg</file>
+    <file alias="icons/setting.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/setting.svg</file>
+    <file alias="icons/smart-phone-gadget-device-phone-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/smart-phone-gadget-device-phone-svgrepo-com.svg</file>
+    <file alias="icons/smart-watch-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/smart-watch-svgrepo-com.svg</file>
+    <file alias="icons/video-svgrepo-com (Copy).svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/video-svgrepo-com (Copy).svg</file>
+    <file alias="icons/youtube-color-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/youtube-color-svgrepo-com.svg</file>
+    <file alias="images/Mountain View Wallpaper, Living Room Interior Wallpaper, Cozy Home.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/Mountain View Wallpaper, Living Room Interior Wallpaper, Cozy Home.jpeg</file>
+    <file alias="images/home.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/home.jpeg</file>
+  </qresource>
+</RCC>
+

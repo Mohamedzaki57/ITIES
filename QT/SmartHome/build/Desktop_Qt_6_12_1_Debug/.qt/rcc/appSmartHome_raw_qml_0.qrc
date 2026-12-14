@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="/qt/qml/SmartHome/">
+    <file alias="Main.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/Main.qml</file>
+    <file alias="LeftBar.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/LeftBar.qml</file>
+    <file alias="SmartMain.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/SmartMain.qml</file>
+    <file alias="TopBar.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/TopBar.qml</file>
+    <file alias="BottomBar.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/BottomBar.qml</file>
+    <file alias="CenRec.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/CenRec.qml</file>
+  </qresource>
+</RCC>
+

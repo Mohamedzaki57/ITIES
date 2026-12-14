@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>myhome.jpeg</file>
+        <file>main2.jpeg</file>
+        <file>homeicon.png</file>
+    </qresource>
+</RCC>

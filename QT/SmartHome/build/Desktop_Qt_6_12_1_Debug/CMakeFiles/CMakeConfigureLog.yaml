@@ -16390,3 +16390,807 @@ events:
         - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
         - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
 ...
+
+---
+events:
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:13 (find_package)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:154 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:38 (_qt_internal_find_third_party_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:125 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:106 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "Vulkan"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "dependency_provider::qt_maintenance_tool_dependency"
+        mode: "provider"
+        reason: "not_found"
+      -
+        path: "/usr/share/cmake-4.2/Modules/FindVulkan.cmake"
+        mode: "module"
+        reason: "not_found"
+    found: null
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64"
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+      CMAKE_INSTALL_PREFIX: "/tmp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/tmp"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_MODULE_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:38 (_qt_internal_find_third_party_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:125 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:106 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "WrapVulkanHeaders"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "dependency_provider::qt_maintenance_tool_dependency"
+        mode: "provider"
+        reason: "not_found"
+      -
+        path: "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake"
+        mode: "module"
+        reason: "not_found"
+    found: null
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64"
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+      CMAKE_INSTALL_PREFIX: "/tmp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/tmp"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_MODULE_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
+...
+
+---
+events:
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:13 (find_package)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:154 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:38 (_qt_internal_find_third_party_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:125 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:106 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "Vulkan"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "dependency_provider::qt_maintenance_tool_dependency"
+        mode: "provider"
+        reason: "not_found"
+      -
+        path: "/usr/share/cmake-4.2/Modules/FindVulkan.cmake"
+        mode: "module"
+        reason: "not_found"
+    found: null
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64"
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+      CMAKE_INSTALL_PREFIX: "/tmp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/tmp"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_MODULE_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:38 (_qt_internal_find_third_party_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:125 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:106 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "WrapVulkanHeaders"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "dependency_provider::qt_maintenance_tool_dependency"
+        mode: "provider"
+        reason: "not_found"
+      -
+        path: "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake"
+        mode: "module"
+        reason: "not_found"
+    found: null
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64"
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+      CMAKE_INSTALL_PREFIX: "/tmp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/tmp"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_MODULE_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
+...
+
+---
+events:
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:13 (find_package)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:154 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:38 (_qt_internal_find_third_party_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:125 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:106 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "Vulkan"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "dependency_provider::qt_maintenance_tool_dependency"
+        mode: "provider"
+        reason: "not_found"
+      -
+        path: "/usr/share/cmake-4.2/Modules/FindVulkan.cmake"
+        mode: "module"
+        reason: "not_found"
+    found: null
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64"
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+      CMAKE_INSTALL_PREFIX: "/tmp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/tmp"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_MODULE_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:38 (_qt_internal_find_third_party_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:125 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:106 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "WrapVulkanHeaders"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "dependency_provider::qt_maintenance_tool_dependency"
+        mode: "provider"
+        reason: "not_found"
+      -
+        path: "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake"
+        mode: "module"
+        reason: "not_found"
+    found: null
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64"
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+      CMAKE_INSTALL_PREFIX: "/tmp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/tmp"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_MODULE_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
+...
+
+---
+events:
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:13 (find_package)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:154 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:38 (_qt_internal_find_third_party_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:125 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:106 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "Vulkan"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "dependency_provider::qt_maintenance_tool_dependency"
+        mode: "provider"
+        reason: "not_found"
+      -
+        path: "/usr/share/cmake-4.2/Modules/FindVulkan.cmake"
+        mode: "module"
+        reason: "not_found"
+    found: null
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64"
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/tmp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/tmp"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_MODULE_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:38 (_qt_internal_find_third_party_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:125 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:106 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "WrapVulkanHeaders"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "dependency_provider::qt_maintenance_tool_dependency"
+        mode: "provider"
+        reason: "not_found"
+      -
+        path: "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake"
+        mode: "module"
+        reason: "not_found"
+    found: null
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64"
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/tmp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/tmp"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_MODULE_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
+...
+
+---
+events:
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:13 (find_package)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:154 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:38 (_qt_internal_find_third_party_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:125 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:106 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "Vulkan"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "dependency_provider::qt_maintenance_tool_dependency"
+        mode: "provider"
+        reason: "not_found"
+      -
+        path: "/usr/share/cmake-4.2/Modules/FindVulkan.cmake"
+        mode: "module"
+        reason: "not_found"
+    found: null
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64"
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+      CMAKE_INSTALL_PREFIX: "/tmp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/tmp"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_MODULE_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:38 (_qt_internal_find_third_party_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:125 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/Desktop_Qt_6_12_1_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:106 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "WrapVulkanHeaders"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "dependency_provider::qt_maintenance_tool_dependency"
+        mode: "provider"
+        reason: "not_found"
+      -
+        path: "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake"
+        mode: "module"
+        reason: "not_found"
+    found: null
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64"
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+        - "/usr/bin"
+        - "/home/mohamedzaki/Qt/Tools/Ninja"
+      CMAKE_INSTALL_PREFIX: "/tmp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/tmp"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_MODULE_PATH:
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
+        - "/home/mohamedzaki/Qt/6.12.1/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
+...

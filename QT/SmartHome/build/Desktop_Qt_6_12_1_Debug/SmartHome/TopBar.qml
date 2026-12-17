@@ -1,5 +1,6 @@
 import QtQuick
 import QtQuick.Controls
+import QtQuick.Layouts
 pragma ComponentBehavior: Bound
 Rectangle{
 
@@ -7,8 +8,11 @@ Rectangle{
     property int msize: 60
     implicitWidth:msize*14
     implicitHeight:msize
-    color:"#99808080"
-
+    gradient: Gradient {
+        GradientStop { position: 0.0; color: "#B3B9A0B0" }   // lighter top
+        GradientStop { position: 0.5; color: "#999080A9" }   // your original, 60%
+        GradientStop { position: 1.0; color: "#99796676" }   // darker bottom
+    }
     radius:msize
     visible:true
     property bool homepage: false
@@ -18,82 +22,68 @@ Rectangle{
     property bool setting:false
 
 
-    Row{
+    RowLayout {
+        anchors.fill: parent
+        anchors.leftMargin: topBar.msize / 7
+        anchors.rightMargin: topBar.msize / 3
+        spacing: topBar.msize / 7
 
-        anchors.fill:parent
-        spacing:topBar.msize/7
-        leftPadding: topBar.msize/7
-        rightPadding: topBar.msize/3
 
         Icon{
             id: homeIcon
 
 
-                anchors.verticalCenter: parent.verticalCenter
-                source: "icons/home.svg"
-                size:topBar.msize/1.7
-                onClicked:{
-                    console.log("home pressed")
-                }
-
+            Layout.alignment: Qt.AlignVCenter
+               source: "icons/account.svg"
+               size: topBar.msize / 1.7
+               onClicked: console.log("account pressed")
 
         }
 
         TxtF{
-            anchors.verticalCenter: parent.verticalCenter
-            width:topBar.msize*6
-            height:topBar.msize
-            fieldRadius:topBar.msize/2
+            Layout.alignment: Qt.AlignVCenter
+            Layout.preferredWidth: topBar.msize * 5
+            Layout.preferredHeight: topBar.msize
+            fieldRadius: topBar.msize / 2
 
         }
 
+          Item { Layout.fillWidth: true }
+
+          Row {
+               Layout.alignment: Qt.AlignVCenter
+               spacing: topBar.msize / 7
+
+           Icon{
+               anchors.verticalCenter: parent.verticalCenter
+
+               source:"icons/setting.svg"
+               size:topBar.msize/2
+               onClicked:{
+                   console.log("setting pressed")
+               }
+           }
+           Icon{
+               anchors.verticalCenter: parent.verticalCenter
+
+               source:"icons/notification.svg"
+               size:topBar.msize/2
+               onClicked:{
+                   console.log("notification pressed")
+               }
+           }
+           Icon{
+               anchors.verticalCenter: parent.verticalCenter
+
+               source:"icons/power.svg"
+               size:topBar.msize/2
+               onClicked:{
+                   console.log("power pressed")
+               }
+           }
+         }
 
 
-        Icon{
-            anchors.verticalCenter: parent.verticalCenter
-
-            source:"icons/light.svg"
-            size:topBar.msize/1.7
-            onClicked:{
-                console.log("light pressed")
-            }
-        }
-        Icon{
-            anchors.verticalCenter: parent.verticalCenter
-
-            source:"icons/layers.svg"
-            size:topBar.msize/1.7
-            onClicked:{
-                console.log("layers pressed")
-            }
-        }
-        Icon{
-            anchors.verticalCenter: parent.verticalCenter
-
-            source:"icons/home.svg"
-            size:topBar.msize/1.7
-            onClicked:{
-                console.log("home pressed")
-            }
-        }
-        Icon{
-            anchors.verticalCenter: parent.verticalCenter
-
-            source:"icons/setting.svg"
-            size:topBar.msize/1.7
-            onClicked:{
-                console.log("home pressed")
-            }
-        }
-        Icon{
-            anchors.verticalCenter: parent.verticalCenter
-
-            source:"icons/down.svg"
-            size:topBar.msize/1.7
-            onClicked:{
-                console.log("home pressed")
-            }
-    }
 
 
 }
@@ -112,8 +102,8 @@ Rectangle{
 
         signal clicked()
 
-        implicitHeight: root.size*2.2
-        implicitWidth: root.size*1.69
+        implicitHeight: root.size*1.49
+        implicitWidth: root.size*1.6
 
         Rectangle {
             anchors.fill: parent
@@ -175,7 +165,7 @@ Rectangle{
     background: Rectangle {
         radius: control.fieldRadius
         color: control.fieldColor
-        border.color: control.activeFocus ? "#021222" : control.borderColor
+        border.color: control.activeFocus ? "#291930" : control.borderColor
         border.width: control.borderWidth
     }
 

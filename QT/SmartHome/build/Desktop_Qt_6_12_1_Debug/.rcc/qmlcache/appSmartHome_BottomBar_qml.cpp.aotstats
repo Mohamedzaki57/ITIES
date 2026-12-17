@@ -26,7 +26,7 @@
                             "column": 12,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 13,
+                            "line": 15,
                             "message": ""
                         },
                         {
@@ -34,7 +34,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "radiusValue",
-                            "line": 27,
+                            "line": 29,
                             "message": ""
                         },
                         {
@@ -42,7 +42,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "checkedColor",
-                            "line": 29,
+                            "line": 31,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -50,7 +50,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 35,
+                            "line": 37,
                             "message": ""
                         },
                         {
@@ -58,7 +58,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 36,
+                            "line": 38,
                             "message": ""
                         },
                         {
@@ -66,7 +66,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 40,
+                            "line": 42,
                             "message": ""
                         },
                         {
@@ -74,7 +74,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 42,
+                            "line": 44,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: conversion to QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -82,7 +82,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 39,
+                            "line": 41,
                             "message": ""
                         },
                         {
@@ -90,7 +90,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 51,
+                            "line": 53,
                             "message": ""
                         },
                         {
@@ -98,7 +98,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 55,
+                            "line": 57,
                             "message": ""
                         },
                         {
@@ -106,7 +106,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 56,
+                            "line": 58,
                             "message": ""
                         },
                         {
@@ -114,7 +114,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "bold",
-                            "line": 57,
+                            "line": 59,
                             "message": ""
                         },
                         {
@@ -122,7 +122,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 58,
+                            "line": 60,
                             "message": ""
                         },
                         {
@@ -130,7 +130,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 63,
+                            "line": 65,
                             "message": "Cannot generate efficient code for incomparable types QString and QQuickImageBase::source with type QUrl"
                         },
                         {
@@ -138,7 +138,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 64,
+                            "line": 66,
                             "message": ""
                         },
                         {
@@ -146,7 +146,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 65,
+                            "line": 67,
                             "message": ""
                         },
                         {
@@ -154,7 +154,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "sourceSize",
-                            "line": 66,
+                            "line": 68,
                             "message": ""
                         },
                         {
@@ -162,7 +162,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 67,
+                            "line": 69,
                             "message": ""
                         },
                         {
@@ -170,7 +170,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 68,
+                            "line": 70,
                             "message": ""
                         },
                         {
@@ -178,7 +178,7 @@
                             "column": 52,
                             "durationMicroseconds": 0,
                             "functionName": "cursorShape",
-                            "line": 72,
+                            "line": 74,
                             "message": ""
                         },
                         {
@@ -186,7 +186,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "onTapped",
-                            "line": 73,
+                            "line": 75,
                             "message": ""
                         },
                         {
@@ -194,7 +194,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 81,
+                            "line": 83,
                             "message": ""
                         },
                         {
@@ -202,7 +202,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 80,
+                            "line": 82,
                             "message": ""
                         },
                         {
@@ -210,7 +210,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 86,
+                            "line": 88,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -218,7 +218,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 99,
+                            "line": 101,
                             "message": "Cannot load property icon from (component in /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/BottomBar.qml)::modelData with type QVariant."
                         },
                         {
@@ -226,7 +226,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "size",
-                            "line": 100,
+                            "line": 102,
                             "message": ""
                         },
                         {
@@ -234,7 +234,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "checked",
-                            "line": 102,
+                            "line": 104,
                             "message": ""
                         },
                         {
@@ -242,7 +242,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 103,
+                            "line": 105,
                             "message": "Cannot load property name from (component in /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/BottomBar.qml)::modelData with type QVariant."
                         },
                         {
@@ -250,7 +250,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 98,
+                            "line": 100,
                             "message": ""
                         },
                         {
@@ -258,7 +258,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "size",
-                            "line": 115,
+                            "line": 117,
                             "message": ""
                         },
                         {
@@ -266,7 +266,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "checked",
-                            "line": 117,
+                            "line": 119,
                             "message": ""
                         },
                         {
@@ -274,7 +274,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 118,
+                            "line": 120,
                             "message": ""
                         },
                         {
@@ -282,7 +282,7 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 112,
+                            "line": 114,
                             "message": ""
                         }
                     ],

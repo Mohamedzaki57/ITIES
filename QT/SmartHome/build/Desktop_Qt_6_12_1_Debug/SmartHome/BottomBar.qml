@@ -7,9 +7,11 @@ Rectangle{
     property int msize: 60
     implicitWidth:msize*10
     implicitHeight:msize
-    color:"#99808080"
-
-
+    gradient: Gradient {
+        GradientStop { position: 0.0; color: "#B3B9A0B0" }   // lighter top
+        GradientStop { position: 0.5; color: "#999080A9" }   // your original, 60%
+        GradientStop { position: 1.0; color: "#99796676" }   // darker bottom
+    }
     radius:msize
     visible:true
     property bool homepage: false

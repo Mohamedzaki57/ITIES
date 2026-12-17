@@ -30,7 +30,7 @@
     <file alias="icons/notification.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/notification.svg</file>
     <file alias="icons/pause-1006-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/pause-1006-svgrepo-com.svg</file>
     <file alias="icons/plus-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/plus-svgrepo-com.svg</file>
-    <file alias="icons/power-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/power-svgrepo-com.svg</file>
+    <file alias="icons/power.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/power.svg</file>
     <file alias="icons/security-camera.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/security-camera.svg</file>
     <file alias="icons/security-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/security-svgrepo-com.svg</file>
     <file alias="icons/setting.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/setting.svg</file>
@@ -43,6 +43,7 @@
     <file alias="images/home.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/home.jpeg</file>
     <file alias="images/living.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/living.jpeg</file>
     <file alias="images/living2.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/living2.jpeg</file>
+    <file alias="images/sunny.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/sunny.jpeg</file>
   </qresource>
 </RCC>
 

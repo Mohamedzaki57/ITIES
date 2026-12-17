@@ -31,34 +31,44 @@ Rectangle{
         RowLayout {
             id:firstrow
         Layout.fillWidth:true
-        Layout.preferredHeight:parent.height/3
+        Layout.fillHeight:true
+        Layout.preferredHeight:2
           spacing:cenRec.msize/7
 
-          Roomc {
+          RoomsV {
               Layout.fillWidth: true
-              Layout.preferredWidth: 1     // same value = equal width
+              Layout.preferredWidth: 3  // same value = equal width
               Layout.fillHeight: true
               radius: cenRec.msize/2
-              bottomSource:"images/living.jpeg"
-              color: "#ff808080"
+
           }
 
-          Weather {
-              id:weath
+          Roomc{
               Layout.fillWidth: true
-              Layout.preferredWidth: 1     // same value = equal width
+              Layout.preferredWidth: 1   // same value = equal width
               Layout.fillHeight: true
-              tempIcon: "icons/sun.svg"
-              humidityIcon: "icons/drop.svg"
-              temperature: 27.4
-              humidity: 55
-              textColor:"black"
-              size:weath.height/3
+              radius: cenRec.msize/2
+              bottomSource:"images/sunny.jpeg"
+              size:cenRec.msize
+              text:"22 ℃"
           }
+
+          // Weather {
+          //     id:weath
+          //     Layout.fillWidth: true
+          //     Layout.preferredWidth: 1     // same value = equal width
+          //     Layout.fillHeight: true
+          //     tempIcon: "icons/sun.svg"
+          //     humidityIcon: "icons/drop.svg"
+          //     temperature: 27.4
+          //     humidity: 55
+          //     textColor:"black"
+          //     size:weath.height/3
+          // }
 
           Rectangle {
               Layout.fillWidth: true
-              Layout.preferredWidth: 1     // same value = equal width
+              Layout.preferredWidth: 2   // same value = equal width
               Layout.fillHeight: true
               radius: cenRec.msize/1.5
               color: "#ff808080"
@@ -68,7 +78,8 @@ Rectangle{
         RowLayout {
             id:secondrow
         Layout.fillWidth:true
-        Layout.preferredHeight:1.8*parent.height/3
+        Layout.fillHeight:true
+        Layout.preferredHeight:2
           spacing:cenRec.msize/7
 
           Repeater {
@@ -86,6 +97,126 @@ Rectangle{
 
     }
 
+/////////////////////////list view
+    component RoomsV:ListView{
+        id:roomsView
+        property real size:40
+        property real radius:20
+
+        property real topOpacity: 1.0
+        implicitWidth:size*3
+        implicitHeight:size*2
+
+        orientation: ListView.Horizontal
+        spacing: size / 6
+        clip: true
+        boundsBehavior: Flickable.StopAtBounds
+        footerPositioning:ListView.OverlayFooter
+        // snap card by card
+        snapMode: ListView.SnapToItem
+        highlightRangeMode: ListView.StrictlyEnforceRange
+
+        property int visibleCards: 3
+          property real cardWidth: (width - spacing * (visibleCards - 1)) / visibleCards
+
+          model: [
+              { photo: "images/living.jpeg",  name: "Living Room" },
+              { photo: "images/living2.jpeg", name: "Kitchen" },
+              { photo: "images/living.jpeg", name: "Bedroom" },
+              { photo: "images/living2.jpeg",    name: "Bathroom" },
+              { photo: "images/living.jpeg",  name: "Garden" }
+          ]
+
+          delegate: Roomc {
+              required property var modelData
+
+              width: roomsView.width
+              height: roomsView.height
+              radius: roomsView.radius
+              bottomSource: modelData.photo
+              text: modelData.name
+          }
+    }
+
+///////////////////////////////room compo
+    component Roomc:Rectangle {
+        id: card
+
+        property alias bottomSource: bottomImg.source
+        property alias topSource: topImg.source
+        property real topOpacity: 1.0      // 1 = only top image, 0 = only bottom image
+        property real size:40
+        property  string text:"loading.."
+        implicitWidth:size*3
+        implicitHeight:size*2
+
+
+        radius: cenRec.msize*2
+        color: "#ff808080"
+
+        // Both images, clipped to the rounded shape
+        Rectangle {
+             id: roundMask
+             anchors.fill: parent
+             radius: card.radius
+             color:card.color
+             visible: true
+             layer.enabled: true
+         }
+        Item {
+            anchors.fill: parent
+            layer.enabled: true
+            layer.effect: MultiEffect {
+                maskEnabled: true
+                maskSource: roundMask
+            }
+
+            Image {
+                id: bottomImg
+                anchors.fill: parent
+                fillMode: Image.PreserveAspectCrop
+
+            }
+
+            Image {
+                id: topImg
+                anchors.fill: parent
+                fillMode: Image.PreserveAspectCrop
+                opacity: card.topOpacity
+                Behavior on opacity { NumberAnimation { duration: 250 } }
+            }
+
+            Text{
+                id:txt
+                anchors.bottom:parent.bottom
+                anchors.left:parent.left
+                anchors.bottomMargin :card.size/4
+                anchors.leftMargin:card.size/1.5
+               font.pixelSize:card.size/2.3
+               font.weight:Font.Bold
+               text:card.text
+               color:"#CCCCCC"
+
+            }
+        }
+
+    }
+
+
+
+    component Icon:Image {
+
+        property real size: cenRec.msize/2
+        width:size
+        height:size
+        sourceSize.width:size
+        sourceSize.height:size
+        fillMode:Image.PreserveAspectFit
+
+
+    }
+
+    ///////////////////////
     component Weather: Rectangle {
         id: weather
 
@@ -148,70 +279,6 @@ Rectangle{
         }
     }
 
-///////////////////////////////room compo
-    component Roomc:Rectangle {
-        id: card
-
-        property alias bottomSource: bottomImg.source
-        property alias topSource: topImg.source
-        property real topOpacity: 1.0      // 1 = only top image, 0 = only bottom image
-        property real size:40
-
-        implicitWidth:size*3
-        implicitHeight:size*2
-
-
-        radius: cenRec.msize*2
-        color: "#ff808080"
-
-        // Both images, clipped to the rounded shape
-        Rectangle {
-             id: roundMask
-             anchors.fill: parent
-             radius: card.radius
-             color:card.color
-             visible: true
-             layer.enabled: true
-         }
-        Item {
-            anchors.fill: parent
-            layer.enabled: true
-            layer.effect: MultiEffect {
-                maskEnabled: true
-                maskSource: roundMask
-            }
-
-            Image {
-                id: bottomImg
-                anchors.fill: parent
-                fillMode: Image.PreserveAspectCrop
-
-            }
-
-            Image {
-                id: topImg
-                anchors.fill: parent
-                fillMode: Image.PreserveAspectCrop
-                opacity: card.topOpacity
-                Behavior on opacity { NumberAnimation { duration: 250 } }
-            }
-        }
-
-    }
-
-
-
-    component Icon:Image {
-
-        property real size: cenRec.msize/2
-        width:size
-        height:size
-        sourceSize.width:size
-        sourceSize.height:size
-        fillMode:Image.PreserveAspectFit
-
-
-    }
 
     //////////////////////////////////////square compo
     component Square:Rectangle {

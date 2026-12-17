@@ -30,6 +30,12 @@ ApplicationWindow {
 
 }
 
+/*
+  color:#99808080
+  2:#66808080
+   : hover.hovered     ? Qt.rgba(1, 1, 1, 0.10)
+   color: tap.pressed       ? Qt.rgba(0, 0, 0, 0.25)
+  */
 //     Rectangle {
 //         id: theHome
 //         anchors.fill: parent

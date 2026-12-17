@@ -62,8 +62,8 @@ set(src_and_dest_list
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/SmartHome/icons/pause-1006-svgrepo-com.svg"
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/plus-svgrepo-com.svg"
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/SmartHome/icons/plus-svgrepo-com.svg"
-    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/power-svgrepo-com.svg"
-    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/SmartHome/icons/power-svgrepo-com.svg"
+    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/power.svg"
+    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/SmartHome/icons/power.svg"
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/security-camera.svg"
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/SmartHome/icons/security-camera.svg"
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/security-svgrepo-com.svg"
@@ -88,6 +88,8 @@ set(src_and_dest_list
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/SmartHome/images/living.jpeg"
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/living2.jpeg"
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/SmartHome/images/living2.jpeg"
+    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/sunny.jpeg"
+    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/SmartHome/images/sunny.jpeg"
 
 )
 set(timestamp_file "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/.qt/appSmartHome_res.txt")

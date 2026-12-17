@@ -22,7 +22,7 @@ set_source_files_properties(GLB.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 
 set_target_properties(appSmartHome PROPERTIES AUTORCC ON)
 
-target_sources(appSmartHome PRIVATE GLB.qml)
+target_sources(appSmartHome PRIVATE)
 
 file(
   GLOB_RECURSE ICON_FILE
@@ -32,6 +32,8 @@ file(
   GLOB_RECURSE IMAGE_FILE
   RELATIVE ${CMAKE_CURRENT_SOURCE_DIR}
   images/*)
+
+set_source_files_properties(Globals.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 
 qt_add_qml_module(
   appSmartHome
@@ -45,6 +47,7 @@ qt_add_qml_module(
   BottomBar.qml
   CenRec.qml
   GLB.qml
+  Globals.qml
   RESOURCES
   ${ICON_FILE}
   ${IMAGE_FILE})

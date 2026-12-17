@@ -10,7 +10,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 8,
+                            "line": 9,
                             "message": ""
                         },
                         {
@@ -18,7 +18,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 9,
+                            "line": 10,
                             "message": ""
                         },
                         {
@@ -26,39 +26,39 @@
                             "column": 12,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 12,
+                            "line": 16,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 17,
+                            "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 24,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 22,
-                            "durationMicroseconds": 0,
-                            "functionName": "leftPadding",
-                            "line": 25,
+                            "line": 29,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
                             "column": 23,
                             "durationMicroseconds": 0,
-                            "functionName": "rightPadding",
+                            "functionName": "fill",
                             "line": 26,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 22,
+                            "column": 29,
                             "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 23,
+                            "functionName": "leftMargin",
+                            "line": 27,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "rightMargin",
+                            "line": 28,
                             "message": ""
                         },
                         {
@@ -66,7 +66,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "size",
-                            "line": 34,
+                            "line": 38,
                             "message": ""
                         },
                         {
@@ -74,167 +74,135 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 35,
+                            "line": 39,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 41,
+                            "column": 31,
                             "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 32,
+                            "functionName": "alignment",
+                            "line": 36,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 19,
+                            "codegenResult": 0,
+                            "column": 26,
                             "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 44,
-                            "message": "Could not find property \"width\"."
+                            "functionName": "fieldRadius",
+                            "line": 47,
+                            "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 20,
+                            "codegenResult": 0,
+                            "column": 31,
                             "durationMicroseconds": 0,
-                            "functionName": "height",
+                            "functionName": "alignment",
+                            "line": 44,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "preferredWidth",
                             "line": 45,
-                            "message": "Could not find property \"height\"."
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "preferredHeight",
+                            "line": 46,
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
                             "column": 25,
                             "durationMicroseconds": 0,
-                            "functionName": "fieldRadius",
-                            "line": 46,
+                            "functionName": "spacing",
+                            "line": 55,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 37,
+                            "codegenResult": 0,
+                            "column": 34,
                             "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 43,
-                            "message": "Could not find property \"verticalCenter\"."
+                            "functionName": "alignment",
+                            "line": 54,
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 18,
+                            "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "size",
-                            "line": 56,
+                            "line": 61,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 23,
+                            "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 57,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 53,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "size",
-                            "line": 65,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "onClicked",
-                            "line": 66,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
                             "line": 62,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "size",
-                            "line": 74,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "onClicked",
-                            "line": 75,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
+                            "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
+                            "line": 58,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "size",
+                            "line": 70,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
                             "line": 71,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "size",
-                            "line": 83,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "onClicked",
-                            "line": 84,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
+                            "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
+                            "line": 67,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "size",
+                            "line": 79,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
                             "line": 80,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 18,
-                            "durationMicroseconds": 0,
-                            "functionName": "size",
-                            "line": 92,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "onClicked",
-                            "line": 93,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
+                            "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 89,
+                            "line": 76,
                             "message": ""
                         },
                         {
@@ -242,7 +210,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "radiusValue",
-                            "line": 107,
+                            "line": 97,
                             "message": ""
                         },
                         {
@@ -250,7 +218,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "checkedColor",
-                            "line": 109,
+                            "line": 99,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -258,7 +226,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 115,
+                            "line": 105,
                             "message": ""
                         },
                         {
@@ -266,7 +234,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 116,
+                            "line": 106,
                             "message": ""
                         },
                         {
@@ -274,7 +242,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 120,
+                            "line": 110,
                             "message": ""
                         },
                         {
@@ -282,7 +250,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 122,
+                            "line": 112,
                             "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: conversion to QVariant -> QColor stored as QVariant"
                         },
                         {
@@ -290,7 +258,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 119,
+                            "line": 109,
                             "message": ""
                         },
                         {
@@ -298,7 +266,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 131,
+                            "line": 121,
                             "message": ""
                         },
                         {
@@ -306,7 +274,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 135,
+                            "line": 125,
                             "message": ""
                         },
                         {
@@ -314,7 +282,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 136,
+                            "line": 126,
                             "message": ""
                         },
                         {
@@ -322,6 +290,54 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "bold",
+                            "line": 127,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 128,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 133,
+                            "message": "Cannot generate efficient code for incomparable types QString and QQuickImageBase::source with type QUrl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 134,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 135,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "sourceSize",
+                            "line": 136,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "fillMode",
                             "line": 137,
                             "message": ""
                         },
@@ -334,59 +350,11 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 30,
-                            "durationMicroseconds": 0,
-                            "functionName": "visible",
-                            "line": 143,
-                            "message": "Cannot generate efficient code for incomparable types QString and QQuickImageBase::source with type QUrl"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 144,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 145,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 33,
-                            "durationMicroseconds": 0,
-                            "functionName": "sourceSize",
-                            "line": 146,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "fillMode",
-                            "line": 147,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 45,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 148,
-                            "message": ""
-                        },
-                        {
                             "codegenResult": 0,
                             "column": 52,
                             "durationMicroseconds": 0,
                             "functionName": "cursorShape",
-                            "line": 152,
+                            "line": 142,
                             "message": ""
                         },
                         {
@@ -394,7 +362,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "onTapped",
-                            "line": 153,
+                            "line": 143,
                             "message": ""
                         },
                         {
@@ -402,7 +370,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 173,
+                            "line": 163,
                             "message": "Could not find property \"verticalAlignment\"."
                         },
                         {
@@ -410,7 +378,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "onAccepted",
-                            "line": 182,
+                            "line": 172,
                             "message": "Could not find signal \"accepted\"."
                         },
                         {
@@ -418,7 +386,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 176,
+                            "line": 166,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -426,7 +394,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 177,
+                            "line": 167,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -434,7 +402,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 178,
+                            "line": 168,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -442,7 +410,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 179,
+                            "line": 169,
                             "message": "Cannot access value for name control"
                         }
                     ],

@@ -8,5 +8,6 @@ SmartMain 254.0 SmartMain.qml
 TopBar 254.0 TopBar.qml
 BottomBar 254.0 BottomBar.qml
 CenRec 254.0 CenRec.qml
+singleton GLB 254.0 GLB.qml
 depends QtQuick
 

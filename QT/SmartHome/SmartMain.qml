@@ -1,11 +1,11 @@
 import QtQuick
-import QtQuick.Layouts
+// import QtQuick.Layouts
 
 Item {
 
     id: theHome
     property int gap: 800
-    width:gap*1.6
+    width:gap*1.78
     height:gap
  visible:true
 
@@ -16,53 +16,56 @@ Item{
 
     id:myitem
     anchors.centerIn:parent
-    width:(theHome.gap *1.6)/2
-    height:theHome.gap/2
+    width:(theHome.gap *1.78)
+    height:theHome.gap
     anchors.margins:theHome.gap/10
+
     Row{
 
-        anchors.fill:parent
-        anchors.margins:10
-        spacing:20
+        anchors.fill:myitem
+        anchors.leftMargin:theHome.gap/6
+        anchors.margins:theHome.gap/20
+        spacing:theHome.gap/40
 
         LeftBar{
             id:leftbar
-            anchors.left:parent.left
-            anchors.verticalCenter:parent.verticalCenter
+            anchors.left:myitem.left
+            anchors.verticalCenter:myitem.verticalCenter
 
-            anchors.margins:10
 
-            msize:theHome.gap/20
+
+            msize:theHome.gap/11
         }
 
-        ColumnLayout{
+        Column{
+            id:centcolm
             anchors.top:myitem.top
             anchors.left:leftbar.right
-
-            anchors.margins:theHome.gap/40
-            spacing:20
+            anchors.margins:theHome.gap/30
+            // anchors.margin:theHome.gap/2
+            spacing:theHome.gap/45
 
             TopBar{
 
-                 Layout.alignment:Qt.AlignTop
 
-                msize:theHome.gap/15
+
+
+                msize:theHome.gap/10
 
             }
             CenRec{
 
 
-                Layout.alignment:Qt.AlignVCenter
 
-               msize:theHome.gap/15
+               msize:theHome.gap/10
             }
 
             BottomBar{
 
-                Layout.alignment:Qt.AlignBottom
 
+             anchors.horizontalCenter:centcolm.horizontalCenter
 
-                msize:theHome.gap/15
+                msize:theHome.gap/11
             }
 
         }

@@ -6,6 +6,7 @@
     <file alias="TopBar.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/TopBar.qml</file>
     <file alias="BottomBar.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/BottomBar.qml</file>
     <file alias="CenRec.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/CenRec.qml</file>
+    <file alias="GLB.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/GLB.qml</file>
   </qresource>
 </RCC>
 

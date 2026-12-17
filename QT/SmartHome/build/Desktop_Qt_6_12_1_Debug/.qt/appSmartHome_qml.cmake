@@ -14,6 +14,8 @@ set(src_and_dest_list
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/SmartHome/BottomBar.qml"
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/CenRec.qml"
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/SmartHome/CenRec.qml"
+    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/GLB.qml"
+    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/SmartHome/GLB.qml"
 
 )
 set(timestamp_file "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/.qt/appSmartHome_qml.txt")

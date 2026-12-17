@@ -1,22 +1,22 @@
 import QtQuick
 
-import QtQuick.Controls.Basic
+import QtQuick.Controls.Material
 import QtQuick.Controls
 
 ApplicationWindow {
     id: window
     property int scope:500
-    width: 1.6*scope
+    width: 1.78*scope
     height: scope
     minimumWidth: 200
     minimumHeight: 250
     visible: true
-    title: qsTr("Hello World")
+    title: qsTr("smart home ")
 
 
     Image {
         anchors.fill: parent
-        source: "images/home.jpeg"
+        source: "images/home 2.jpeg"
         fillMode: Image.PreserveAspectCrop
     }
 

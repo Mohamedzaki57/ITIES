@@ -31,26 +31,162 @@
                         },
                         {
                             "codegenResult": 0,
-                            "column": 29,
+                            "column": 36,
                             "durationMicroseconds": 0,
-                            "functionName": "size",
-                            "line": 23,
+                            "functionName": "radiusValue",
+                            "line": 27,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 0,
+                            "functionName": "checkedColor",
+                            "line": 29,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "implicitHeight",
+                            "line": 35,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 15,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "implicitWidth",
+                            "line": 36,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "radius",
+                            "line": 40,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 20,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 42,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: conversion to QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 39,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "centerIn",
+                            "line": 51,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 55,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 56,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "bold",
+                            "line": 57,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 58,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 63,
+                            "message": "Cannot generate efficient code for incomparable types QString and QQuickImageBase::source with type QUrl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 24,
+                            "line": 64,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 16,
+                            "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 25,
+                            "line": 65,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "sourceSize",
+                            "line": 66,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "fillMode",
+                            "line": 67,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 68,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 52,
+                            "durationMicroseconds": 0,
+                            "functionName": "cursorShape",
+                            "line": 72,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTapped",
+                            "line": 73,
                             "message": ""
                         },
                         {
@@ -58,111 +194,95 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 37,
+                            "line": 81,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
                             "column": 22,
                             "durationMicroseconds": 0,
-                            "functionName": "left",
-                            "line": 33,
+                            "functionName": "fill",
+                            "line": 80,
                             "message": ""
                         },
                         {
-                            "codegenResult": 0,
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "model",
+                            "line": 86,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
                             "column": 25,
                             "durationMicroseconds": 0,
-                            "functionName": "margins",
-                            "line": 34,
+                            "functionName": "source",
+                            "line": 99,
+                            "message": "Cannot load property icon from (component in /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/BottomBar.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "size",
+                            "line": 100,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 32,
+                            "column": 26,
                             "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 36,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 19,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 42,
-                            "message": "Cannot access value for name living"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 41,
+                            "functionName": "checked",
+                            "line": 102,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 19,
+                            "column": 27,
                             "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 53,
-                            "message": "Cannot access value for name bedroom"
+                            "functionName": "onClicked",
+                            "line": 103,
+                            "message": "Cannot load property name from (component in /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/BottomBar.qml)::modelData with type QVariant."
                         },
                         {
                             "codegenResult": 0,
-                            "column": 36,
+                            "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 52,
+                            "line": 98,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 19,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 64,
-                            "message": "Cannot access value for name kitchen"
-                        },
-                        {
                             "codegenResult": 0,
-                            "column": 36,
+                            "column": 30,
                             "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 63,
+                            "functionName": "size",
+                            "line": 115,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 19,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 75,
-                            "message": "Cannot access value for name dining"
-                        },
-                        {
                             "codegenResult": 0,
-                            "column": 36,
+                            "column": 34,
                             "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 74,
+                            "functionName": "checked",
+                            "line": 117,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 19,
+                            "codegenResult": 0,
+                            "column": 35,
                             "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 86,
-                            "message": "Cannot access value for name playroom"
+                            "functionName": "onClicked",
+                            "line": 118,
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 36,
+                            "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 85,
+                            "line": 112,
                             "message": ""
                         }
                     ],

@@ -5,91 +5,124 @@ Rectangle{
 
     id:bottomBar
     property int msize: 60
-    implicitWidth:msize*8
+    implicitWidth:msize*10
     implicitHeight:msize
     color:"#99808080"
 
 
     radius:msize
     visible:true
-    property bool living: false
-    property bool bedroom: false
-    property bool kitchen: false
-    property bool dining: false
-    property bool playroom:false
+    property bool homepage: false
+    property bool electricty: false
+    property bool layers: false
+    property bool camera: false
+    property bool setting:false
 
-    component Icon:Rectangle {
+    component Icon:Item {
+        id: root
 
-        property real size: bottomBar.msize
-        width:size
-        height:size
+        property string text: ""
+        property alias source: img.source   // image on the right (optional)
+        property bool checked: false
+        property real radiusValue: root.size
+        property color textColor: "white"
+        property color checkedColor: Qt.rgba(1, 1, 1, 0.20)
+        property real size:32
+        property int mindex
 
+        signal clicked()
 
+        implicitHeight: root.size*1.49
+        implicitWidth: root.size*2.7
+
+        Rectangle {
+            anchors.fill: parent
+            radius: root.radiusValue
+
+            color: tap.pressed       ? Qt.rgba(0, 0, 0, 0.25)
+                 : root.checked      ? root.checkedColor
+                 : hover.hovered     ? Qt.rgba(1, 1, 1, 0.10)
+                 :                     "transparent"
+
+            Behavior on color { ColorAnimation { duration: 120 } }
+
+            Row {
+                id: content
+                anchors.centerIn: parent
+                spacing: 8
+
+                Text {
+                    text: root.text
+                    color: root.textColor
+                    font.bold: root.checked
+                    anchors.verticalCenter: parent.verticalCenter
+                }
+
+                Image {
+                    id: img
+                    visible: img.source !== ""
+                    width: root.size
+                    height: root.size
+                    sourceSize: Qt.size(width, height)
+                    fillMode: Image.PreserveAspectFit
+                    anchors.verticalCenter: parent.verticalCenter
+                }
+            }
+
+            HoverHandler { id: hover; cursorShape: Qt.PointingHandCursor }
+            TapHandler { id: tap; onTapped: root.clicked() }
+        }
     }
 
 
     Row{
+        id:tabRow
+        anchors.fill:parent
+        spacing:bottomBar.msize/6
 
-        anchors.left:parent.left
-        anchors.margins:bottomBar.msize/3
+        property int currentIndex:0
 
-        anchors.verticalCenter:parent.verticalCenter
-        spacing:bottomBar.msize/4
+        Repeater {
+              model: [
+                  { icon: "icons/livingroom.svg", name: "Living Room" },
+                  { icon: "icons/bedroom2.svg",    name: "bedroom"    },
+                  { icon: "icons/dining.svg",    name: "dining"     },
+                  { icon: "icons/kitchen.svg",    name: "Kitchen"    },
+                  { icon: "icons/gaming.svg",    name: "gaming"     }
 
+              ]
         Icon{
+            required property var modelData
+            required property int index
 
-            anchors.verticalCenter:parent.verticalCenter
-            color:living ?"#ff808080" :"#99808080"
+                anchors.verticalCenter: parent.verticalCenter
+                source: modelData.icon
+                size:bottomBar.msize/1.7
 
-            Text {
+                checked: tabRow.currentIndex === index
+                onClicked:{
+                    console.log(modelData.name," pressed")
+                    onClicked: tabRow.currentIndex = index
 
-                text: qsTr("Living ")
-            }
+                }
+        }
         }
 
-        Icon{
+                    Icon{
+                        anchors.verticalCenter: parent.verticalCenter
 
-            anchors.verticalCenter:parent.verticalCenter
-            color:bedroom ?"#ff808080" :"#99808080"
+                        source:"icons/down.svg"
+                        size:bottomBar.msize/2.5
+                        mindex:6
+                        checked: tabRow.currentIndex === mindex
+                        onClicked:{
+                            console.log("home pressed")
+                            onClicked: tabRow.currentIndex = mindex
+                        }
 
-            Text {
 
-                text: qsTr("bedroom ")
-            }
         }
 
-        Icon{
-
-            anchors.verticalCenter:parent.verticalCenter
-            color:kitchen ?"#ff808080" :"#99808080"
-
-            Text {
-
-                text: qsTr("kitchen")
-            }
-        }
-
-        Icon{
-
-            anchors.verticalCenter:parent.verticalCenter
-            color:dining ?"#ff808080" :"#99808080"
-
-            Text {
-
-                text: qsTr("dining")
-            }
-        }
-
-        Icon{
-
-            anchors.verticalCenter:parent.verticalCenter
-            color:playroom ?"#ff808080" :"#99808080"
-
-            Text {
-
-                text: qsTr("playing")
-            }
-        }
 
     }
 

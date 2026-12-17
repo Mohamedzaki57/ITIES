@@ -75,7 +75,7 @@ Rectangle{
            Icon{
                anchors.verticalCenter: parent.verticalCenter
 
-               source:"icons/power.svg"
+               source:"icons/sun.svg"
                size:topBar.msize/2
                onClicked:{
                    console.log("power pressed")

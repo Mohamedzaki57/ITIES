@@ -46,7 +46,6 @@ qt_add_qml_module(
   TopBar.qml
   BottomBar.qml
   CenRec.qml
-  GLB.qml
   Globals.qml
   RESOURCES
   ${ICON_FILE}

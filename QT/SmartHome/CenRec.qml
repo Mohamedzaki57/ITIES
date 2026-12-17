@@ -71,7 +71,7 @@ Rectangle{
               Layout.preferredWidth: 2   // same value = equal width
               Layout.fillHeight: true
               radius: cenRec.msize/1.5
-              color: "#ff808080"
+              color: "transparent"
           }
 
         }
@@ -89,7 +89,7 @@ Rectangle{
                   Layout.preferredWidth: 1     // same value = equal width
                   Layout.fillHeight: true
                   radius: cenRec.msize/1.5
-                  color: "#ff808080"
+                  color: "transparent"//"#ff808080"
               }
           }
 
@@ -195,7 +195,7 @@ Rectangle{
                font.pixelSize:card.size/2.3
                font.weight:Font.Bold
                text:card.text
-               color:"#CCCCCC"
+               color:"#262646"
 
             }
         }

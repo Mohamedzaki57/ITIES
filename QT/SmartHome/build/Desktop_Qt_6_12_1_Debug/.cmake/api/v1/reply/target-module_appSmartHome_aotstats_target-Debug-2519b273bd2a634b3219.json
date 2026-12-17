@@ -155,8 +155,7 @@
 				7,
 				8,
 				9,
-				10,
-				11
+				10
 			]
 		}
 	],
@@ -190,12 +189,6 @@
 			"backtrace" : 0,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmartHome_CenRec_qml.cpp.rule",
-			"sourceGroupIndex" : 1
-		},
-		{
-			"backtrace" : 0,
-			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmartHome_GLB_qml.cpp.rule",
 			"sourceGroupIndex" : 1
 		},
 		{

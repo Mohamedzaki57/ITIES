@@ -9,7 +9,7 @@ Rectangle{
     id:cenRec
     property int msize: 60
     implicitWidth:msize*14
-    implicitHeight:msize*7
+    implicitHeight:msize*6.8
     color:"#55808080"
     radius:msize/3
     visible:true
@@ -18,14 +18,17 @@ Rectangle{
     property bool layers: false
     property bool camera: false
     property bool setting:false
+    property int curRoom: 0
+       signal roomSelected(int index)
 
-
+       // the tab bar changed curRoom, so scroll to that room
+       onCurRoomChanged: if (curRoom !== roomsViews.page) roomsViews.goTo(curRoom)
 
 
     ColumnLayout{
 
         anchors.fill:parent
-        anchors.margins:cenRec.msize/8
+        anchors.margins:cenRec.msize/14
         spacing:cenRec.msize/20
 
         RowLayout {
@@ -36,10 +39,12 @@ Rectangle{
           spacing:cenRec.msize/7
 
           RoomsV {
+              id:roomsViews
               Layout.fillWidth: true
               Layout.preferredWidth: 3  // same value = equal width
               Layout.fillHeight: true
               radius: cenRec.msize/2
+
 
           }
 
@@ -53,18 +58,6 @@ Rectangle{
               text:"22 ℃"
           }
 
-          // Weather {
-          //     id:weath
-          //     Layout.fillWidth: true
-          //     Layout.preferredWidth: 1     // same value = equal width
-          //     Layout.fillHeight: true
-          //     tempIcon: "icons/sun.svg"
-          //     humidityIcon: "icons/drop.svg"
-          //     temperature: 27.4
-          //     humidity: 55
-          //     textColor:"black"
-          //     size:weath.height/3
-          // }
 
           Rectangle {
               Layout.fillWidth: true
@@ -72,6 +65,10 @@ Rectangle{
               Layout.fillHeight: true
               radius: cenRec.msize/1.5
               color: "transparent"
+              Musicplayer{
+                  width:parent.width
+
+              }
           }
 
         }
@@ -82,14 +79,21 @@ Rectangle{
         Layout.preferredHeight:2
           spacing:cenRec.msize/7
 
+            LightPanel {
+
+                Layout.fillWidth:true
+                Layout.fillHeight:true
+                Layout.preferredWidth: 1
+
+            }
           Repeater {
-              model: 3
+              model: 2
               Rectangle {
                   Layout.fillWidth: true
                   Layout.preferredWidth: 1     // same value = equal width
                   Layout.fillHeight: true
                   radius: cenRec.msize/1.5
-                  color: "transparent"//"#ff808080"
+                  color:"transparent"//"#ff808080"
               }
           }
 
@@ -97,7 +101,226 @@ Rectangle{
 
     }
 
-/////////////////////////list view
+//////////////////////////music player//////////////////
+    component Musicplayer:Rectangle{
+      id:music
+      property real volume:40
+      property real timepos:2
+      property bool pause:true
+      property int brightness: 50          // keeps the int value
+
+      MySlider {
+          from: 0
+          to: 100
+          value: parent.brightness                       // property -> slider
+          onMoved: parent.brightness = Math.round(value) // slider -> property
+      }
+
+      Text { text: "Brightness: " + parent.brightness }
+
+
+    }
+    /////////////////////////////////////
+
+
+    component LightPanel:Rectangle {
+        id: panel
+
+        property real size:300
+        implicitWidth: size
+        implicitHeight:size
+        radius: 20
+        color: "#33000000"
+
+        ListModel {
+            id: lightsModel
+            ListElement { name: "Ceiling";    on: true;  level: 80 }
+            ListElement { name: "Desk Lamp";  on: false; level: 50 }
+            ListElement { name: "Wall Light"; on: true;  level: 30 }
+            ListElement { name: "LED Strip";  on: false; level: 100 }
+        }
+
+        ColumnLayout {
+            anchors.fill: parent
+            anchors.margins: panel.width/20
+            spacing:panel.width/25
+
+            Text {
+                text: "Lighting"
+                color: "white"
+                font.pixelSize: panel.width/12
+                font.weight: Font.Bold
+            }
+
+            GridLayout {
+                Layout.fillWidth: true
+                Layout.fillHeight: true
+                columns: 2
+                rowSpacing: panel.width/24
+                columnSpacing:panel.width/24
+
+                Repeater {
+                    model: lightsModel
+
+                    LightModule {
+                        required property int index
+                        required property string name
+                        required property bool on
+                        required property int level
+
+                        Layout.fillWidth: true
+                        Layout.fillHeight: true
+                        Layout.preferredWidth: 1
+                        Layout.preferredHeight: 1
+
+                        lightOn: on
+                        onToggled: (v) => lightsModel.setProperty(index, "on", v)
+                        onLevelMoved: (v) => lightsModel.setProperty(index, "level", v)
+                    }
+                }
+            }
+        }
+    }
+    /////////////////////////////////
+
+    component LightModule:Rectangle {
+        id: module
+
+        property string name: "Light"
+        property bool lightOn: false
+        property int level: 50
+        property color accent: "#E8C98A"
+
+        signal toggled(bool on)
+        signal levelMoved(int level)
+
+        radius: 16
+        color: "#22FFFFFF"
+        border.width: 1
+        border.color: lightOn ? module.accent : "#33FFFFFF"
+        Behavior on border.color { ColorAnimation { duration: 150 } }
+
+        ColumnLayout {
+            anchors.fill: parent
+            anchors.margins: parent.width/12
+            spacing: parent.width/12
+
+            // Name + switch
+            RowLayout {
+                Layout.fillWidth: true
+
+                Text {
+                    Layout.fillWidth: true
+                    text: module.name
+                    color: "white"
+                    font.pixelSize: parent.width/12
+                    font.weight: Font.DemiBold
+                    elide: Text.ElideRight
+                }
+
+                Switch {
+                    id: sw
+                    checked: module.lightOn
+                    onToggled: module.toggled(checked)
+
+                    indicator: Rectangle {
+                        implicitWidth: module.width/4
+                        implicitHeight: module.width/6
+                        radius: height / 2
+                        x: sw.leftPadding
+                        y: parent.height / 2 - height / 2
+                        color: sw.checked ? module.accent : "#55FFFFFF"
+                        Behavior on color { ColorAnimation { duration: 150 } }
+
+                        Rectangle {
+                            anchors.verticalCenter:parent.verticalCenter
+                            width: parent.width*0.4; height: parent.height* 0.65; radius: parent.height* 0.65
+                            y: 3
+                            x: sw.checked ? parent.width - width - 3 : 3
+                            color: "white"
+                            Behavior on x { NumberAnimation { duration: 150 } }
+                        }
+                    }
+                }
+            }
+
+            // Slider + value
+            RowLayout {
+                implicitWidth:module.width/2
+                spacing: 10
+
+                MySlider {
+                    Layout.fillWidth: true
+                    enabled: module.lightOn
+                    opacity: module.lightOn ? 1.0 : 0.4
+                    fillColor: module.accent
+                    from: 0
+                    to: 100
+                    value: module.level
+                    onMoved: module.levelMoved(Math.round(value))
+                }
+
+                Text {
+                    Layout.preferredWidth: module.width/2
+                    horizontalAlignment: Text.AlignTop
+                    text: module.level + "%"
+                    color: "white"
+                    font.pixelSize: 14
+                }
+            }
+        }
+    }
+//////////////////////////////slidar///////////
+      component MySlider:Slider {
+          id: control
+
+          // things you can change from outside
+          property color trackColor: "#44FFFFFF"      // empty part
+          property color fillColor: "#684a80"         // filled part
+          property color handleColor: "#14091c"
+          property color handleBorder: "#492961"
+          property real trackHeight: 8
+          property real handleSize: 26
+          property real size:300
+          implicitWidth: size
+          implicitHeight: size/15
+
+          from: 0
+          to: 100
+          stepSize: 1          // whole numbers only
+          snapMode: Slider.SnapAlways
+
+          background: Rectangle {
+              x: control.leftPadding
+              y: control.topPadding + control.availableHeight / 2 - height / 2
+              width: control.availableWidth
+              height: control.trackHeight
+              radius: height / 2
+              color: control.trackColor
+
+              // filled part
+              Rectangle {
+                  width: control.visualPosition * parent.width
+                  height: parent.height
+                  radius: parent.radius
+                  color: control.fillColor
+              }
+          }
+
+          handle: Rectangle {
+              x: control.leftPadding + control.visualPosition * (control.availableWidth - width)
+              y: control.topPadding + control.availableHeight / 2 - height / 2
+              width: control.handleSize
+              height: control.handleSize
+              radius: width / 2
+              color: control.handleColor
+              border.width: control.pressed ? 3 : 2
+              border.color: control.handleBorder
+              scale: control.pressed ? 1.15 : 1.0
+              Behavior on scale { NumberAnimation { duration: 100 } }
+          }
+      }
+/////////////////////////list view/////////////////////
     component RoomsV:ListView{
         id:roomsView
         property real size:40
@@ -118,6 +341,26 @@ Rectangle{
 
         property int visibleCards: 3
           property real cardWidth: (width - spacing * (visibleCards - 1)) / visibleCards
+         property real step: roomsView.width
+        // number of dots = number of positions you can scroll to
+            property int pages: Math.max(1, count )
+            // follows the swipe live
+            property int page: Math.max(0, Math.min(pages - 1,
+                               Math.round((contentX - originX) / step)))
+        onMovementEnded: if (page !== cenrec.curRoom) cenrec.roomSelected(page)
+
+            function goTo(i) {
+                slide.to = originX + i * step
+                slide.restart()
+            }
+
+            NumberAnimation {
+                id: slide
+                target: roomsView
+                property: "contentX"
+                duration: 300
+                easing.type: Easing.OutCubic
+            }
 
           model: [
               { photo: "images/living.jpeg",  name: "Living Room" },
@@ -136,6 +379,29 @@ Rectangle{
               bottomSource: modelData.photo
               text: modelData.name
           }
+          // Dots
+           PageIndicator {
+               anchors.bottom:parent.bottom
+               anchors.horizontalCenter:parent.horizontalCenter
+               // anchors.bottomMargin:roomsView.size/20
+               count: roomsView.pages
+               currentIndex: roomsView.page
+               interactive: true                       // tap a dot to jump to it
+               onCurrentIndexChanged: if (currentIndex !== roomsView.page)
+                                          roomsView.goTo(currentIndex)
+
+               delegate: Rectangle {
+                   required property int index
+                   implicitWidth: index === roomsView.page ? 18 : 8
+                   implicitHeight: 8
+                   radius: 4
+                   color: index === roomsView.page ? "#E8C98A" : "#66FFFFFF"
+                   Behavior on implicitWidth { NumberAnimation { duration: 150 } }
+                   Behavior on color { ColorAnimation { duration: 150 } }
+                   TapHandler { onTapped: cenrec.roomSelected(index) }
+
+               }
+           }
     }
 
 ///////////////////////////////room compo

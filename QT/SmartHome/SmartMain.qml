@@ -1,5 +1,5 @@
 import QtQuick
-// import QtQuick.Layouts
+import QtQuick.Layouts
 
 Item {
 
@@ -9,7 +9,7 @@ Item {
     height:gap
  visible:true
 
-
+property int curRoom: 0
 
 
 Item{
@@ -22,6 +22,7 @@ Item{
 
     Row{
 
+        id:mainrow
         anchors.fill:myitem
         anchors.leftMargin:theHome.gap/6
         anchors.margins:theHome.gap/20
@@ -29,8 +30,8 @@ Item{
 
         LeftBar{
             id:leftbar
-            anchors.left:myitem.left
-            anchors.verticalCenter:myitem.verticalCenter
+            anchors.left:mainrow.left
+            anchors.verticalCenter:mainrow.verticalCenter
 
 
 
@@ -39,10 +40,10 @@ Item{
 
         Column{
             id:centcolm
-            anchors.top:myitem.top
+            anchors.top:mainrow.top
             anchors.left:leftbar.right
-            anchors.margins:theHome.gap/30
-            // anchors.margin:theHome.gap/2
+            anchors.margins:theHome.gap/40
+            //anchors.margins:theHome.gap/2
             spacing:theHome.gap/45
 
             TopBar{
@@ -54,17 +55,20 @@ Item{
 
             }
             CenRec{
-
+                 id:cenrec
 
 
                msize:theHome.gap/10
+               curRoom: theHome.curRoom
+               onRoomSelected: (i) => theHome.curRoom = i
             }
 
             BottomBar{
 
-
+               id:bottombar
              anchors.horizontalCenter:centcolm.horizontalCenter
-
+             curIndex: theHome.curRoom
+             onTabChosen: (i) => theHome.curRoom = i
                 msize:theHome.gap/11
             }
 

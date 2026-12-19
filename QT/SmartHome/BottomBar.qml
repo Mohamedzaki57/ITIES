@@ -19,7 +19,61 @@ Rectangle{
     property bool layers: false
     property bool camera: false
     property bool setting:false
+    property int curIndex:0
+    signal tabChosen(int index)
 
+    Row{
+        id:tabRow
+        anchors.fill:parent
+        spacing:bottomBar.msize/6
+
+
+
+        Repeater {
+              model: [
+                  { icon: "icons/livingroom.svg", name: "Living Room" },
+                  { icon: "icons/bedroom2.svg",    name: "bedroom"    },
+                  { icon: "icons/dining.svg",    name: "dining"     },
+                  { icon: "icons/kitchen.svg",    name: "Kitchen"    },
+                  { icon: "icons/gaming.svg",    name: "gaming"     }
+
+              ]
+        Icon{
+            required property var modelData
+            required property int index
+
+                anchors.verticalCenter: parent.verticalCenter
+                source: modelData.icon
+                size:bottomBar.msize/1.7
+
+                checked: bottomBar.curIndex === index
+                onClicked:{
+                    console.log(modelData.name," pressed")
+                     // bottomBar.curIndex = index
+                     bottomBar.tabChosen(index)
+                }
+        }
+        }
+
+                    Icon{
+                        anchors.verticalCenter: parent.verticalCenter
+
+                        source:"icons/down.svg"
+                        size:bottomBar.msize/2.5
+                        mindex:6
+                        checked: bottomBar.curIndex === mindex
+                        onClicked:{
+                            console.log("home pressed")
+                            onClicked: bottomBar.curIndex = mindex
+                        }
+
+
+        }
+
+
+    }
+
+    ////////////////////////
     component Icon:Item {
         id: root
 
@@ -76,57 +130,6 @@ Rectangle{
         }
     }
 
-
-    Row{
-        id:tabRow
-        anchors.fill:parent
-        spacing:bottomBar.msize/6
-
-        property int currentIndex:0
-
-        Repeater {
-              model: [
-                  { icon: "icons/livingroom.svg", name: "Living Room" },
-                  { icon: "icons/bedroom2.svg",    name: "bedroom"    },
-                  { icon: "icons/dining.svg",    name: "dining"     },
-                  { icon: "icons/kitchen.svg",    name: "Kitchen"    },
-                  { icon: "icons/gaming.svg",    name: "gaming"     }
-
-              ]
-        Icon{
-            required property var modelData
-            required property int index
-
-                anchors.verticalCenter: parent.verticalCenter
-                source: modelData.icon
-                size:bottomBar.msize/1.7
-
-                checked: tabRow.currentIndex === index
-                onClicked:{
-                    console.log(modelData.name," pressed")
-                    onClicked: tabRow.currentIndex = index
-
-                }
-        }
-        }
-
-                    Icon{
-                        anchors.verticalCenter: parent.verticalCenter
-
-                        source:"icons/down.svg"
-                        size:bottomBar.msize/2.5
-                        mindex:6
-                        checked: tabRow.currentIndex === mindex
-                        onClicked:{
-                            console.log("home pressed")
-                            onClicked: tabRow.currentIndex = mindex
-                        }
-
-
-        }
-
-
-    }
 
 
 }

@@ -7,7 +7,7 @@ QtObject {
     readonly property color background: "#111827"
     readonly property color surface: "#1F2937"
     readonly property color primary: "#3B82F6"
-
+    readonly property color inside :"#876181"
     readonly property color success: "#22C55E"
     readonly property color warning: "#F59E0B"
     readonly property color error: "#EF4444"

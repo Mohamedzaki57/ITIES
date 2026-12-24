@@ -170,7 +170,7 @@ Rectangle{
     }
 
     onAccepted: {
-         console.log("Enter pressed:", text)
+         console.log("Enter:", text)
          // do your action here
          text = ""          // optional: clear the field
          focus = false      // optional: remove focus

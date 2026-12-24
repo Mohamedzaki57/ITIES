@@ -64,7 +64,7 @@ Rectangle{
                         checked: bottomBar.curIndex === mindex
                         onClicked:{
                             console.log("home pressed")
-                            onClicked: bottomBar.curIndex = mindex
+                            // onClicked: bottomBar.curIndex = mindex
                         }
 
 

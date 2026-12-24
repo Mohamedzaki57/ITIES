@@ -43,7 +43,7 @@ Rectangle{
               Layout.fillWidth: true
               Layout.preferredWidth: 3  // same value = equal width
               Layout.fillHeight: true
-              radius: cenRec.msize/2
+              radius: cenRec.msize/3
 
 
           }
@@ -134,30 +134,26 @@ Rectangle{
 
         ListModel {
             id: lightsModel
-            ListElement { name: "Ceiling";    on: true;  level: 80 }
-            ListElement { name: "Desk Lamp";  on: false; level: 50 }
-            ListElement { name: "Wall Light"; on: true;  level: 30 }
-            ListElement { name: "LED Strip";  on: false; level: 100 }
+            ListElement { name: "Living";    on: true;  level: 80 }
+            ListElement { name: "BedRoom";  on: false; level: 50 }
+            ListElement { name: "Kitchen"; on: true;  level: 30 }
+            ListElement { name: "Dining";  on: false; level: 100 }
+            ListElement { name: "Gaming";  on: false; level: 100 }
         }
 
         ColumnLayout {
             anchors.fill: parent
-            anchors.margins: panel.width/20
-            spacing:panel.width/25
+            anchors.margins: panel.height/40
+            spacing:panel.height/40
 
             Text {
-                text: "Lighting"
-                color: "white"
-                font.pixelSize: panel.width/12
+                Layout.alignment:Qt.AlignHCenter
+                text: "Light Control"
+                color: "#b89eb4"
+                font.pixelSize: panel.width/15
                 font.weight: Font.Bold
             }
 
-            GridLayout {
-                Layout.fillWidth: true
-                Layout.fillHeight: true
-                columns: 2
-                rowSpacing: panel.width/24
-                columnSpacing:panel.width/24
 
                 Repeater {
                     model: lightsModel
@@ -180,63 +176,65 @@ Rectangle{
                 }
             }
         }
-    }
+
     /////////////////////////////////
+
 
     component LightModule:Rectangle {
         id: module
 
-        property string name: "Light"
+        property string name: "Light Control"
         property bool lightOn: false
         property int level: 50
-        property color accent: "#E8C98A"
+        property color colorB: "#E8C98A"
 
         signal toggled(bool on)
         signal levelMoved(int level)
 
-        radius: 16
+        radius: module.height/4
         color: "#22FFFFFF"
         border.width: 1
-        border.color: lightOn ? module.accent : "#33FFFFFF"
+        border.color: lightOn ? module.colorB : "#33FFFFFF"
         Behavior on border.color { ColorAnimation { duration: 150 } }
 
         ColumnLayout {
             anchors.fill: parent
-            anchors.margins: parent.width/12
-            spacing: parent.width/12
+            anchors.margins: parent.height/30
+            spacing: parent.height/30
 
             // Name + switch
             RowLayout {
+                id:rowModule
                 Layout.fillWidth: true
-
+                Layout.fillHeight:true
                 Text {
-                    Layout.fillWidth: true
+                    Layout.preferredWidth: rowModule.width/1.5
                     text: module.name
-                    color: "white"
-                    font.pixelSize: parent.width/12
+                    color: module.colorB
+                    font.pixelSize: rowModule.height/2
                     font.weight: Font.DemiBold
-                    elide: Text.ElideRight
+                    // elide: Text.ElideRight
                 }
 
                 Switch {
                     id: sw
                     checked: module.lightOn
                     onToggled: module.toggled(checked)
-
+                    Layout.preferredWidth: rowModule.width/4
+                    Layout.fillHeight:true
                     indicator: Rectangle {
-                        implicitWidth: module.width/4
-                        implicitHeight: module.width/6
-                        radius: height / 2
-                        x: sw.leftPadding
-                        y: parent.height / 2 - height / 2
-                        color: sw.checked ? module.accent : "#55FFFFFF"
+                        width: sw.width
+                        height: sw.height
+                        radius:height / 2
+                        color: sw.checked ? module.colorB : "#55FFFFFF"
                         Behavior on color { ColorAnimation { duration: 150 } }
 
                         Rectangle {
                             anchors.verticalCenter:parent.verticalCenter
-                            width: parent.width*0.4; height: parent.height* 0.65; radius: parent.height* 0.65
-                            y: 3
-                            x: sw.checked ? parent.width - width - 3 : 3
+                            width: parent.width*0.4;
+                            height: parent.height* 0.65;
+                            radius: parent.height* 0.65
+                            x: parent.width-widtM
                             color: "white"
                             Behavior on x { NumberAnimation { duration: 150 } }
                         }
@@ -246,14 +244,18 @@ Rectangle{
 
             // Slider + value
             RowLayout {
-                implicitWidth:module.width/2
-                spacing: 10
+                id:sRowLight
+                Layout.fillWidth:true
+                Layout.fillHeight:true
+                spacing: sRowLight.height/3
 
                 MySlider {
-                    Layout.fillWidth: true
+                    Layout.preferredWidth:sRowLight.width/1.3
+                    Layout.fillHeight:true
+                    size:sRowLight.width/1.3
                     enabled: module.lightOn
                     opacity: module.lightOn ? 1.0 : 0.4
-                    fillColor: module.accent
+                    fillColor: module.colorB
                     from: 0
                     to: 100
                     value: module.level
@@ -261,11 +263,12 @@ Rectangle{
                 }
 
                 Text {
-                    Layout.preferredWidth: module.width/2
-                    horizontalAlignment: Text.AlignTop
+                    Layout.preferredWidth: sRowLight.width/2.7
+                    Layout.fillHeight:true
+                    horizontalAlignment: Text.AlignRight
                     text: module.level + "%"
-                    color: "white"
-                    font.pixelSize: 14
+                    color: module.colorB
+                    font.pixelSize:  sRowLight.height/7
                 }
             }
         }
@@ -291,10 +294,9 @@ Rectangle{
           snapMode: Slider.SnapAlways
 
           background: Rectangle {
-              x: control.leftPadding
-              y: control.topPadding + control.availableHeight / 2 - height / 2
-              width: control.availableWidth
-              height: control.trackHeight
+
+              width: control.width
+              height: control.height
               radius: height / 2
               color: control.trackColor
 
@@ -308,10 +310,10 @@ Rectangle{
           }
 
           handle: Rectangle {
-              x: control.leftPadding + control.visualPosition * (control.availableWidth - width)
+              x: control.leftPadding + control.visualPosition * (control.width - width)
               y: control.topPadding + control.availableHeight / 2 - height / 2
-              width: control.handleSize
-              height: control.handleSize
+              width: control.height/2
+              height: control.height/2
               radius: width / 2
               color: control.handleColor
               border.width: control.pressed ? 3 : 2

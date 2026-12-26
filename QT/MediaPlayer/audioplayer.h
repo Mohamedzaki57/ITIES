@@ -7,7 +7,7 @@
 #include <QAudioOutput>
 #include <QLoggingCategory>
 #include <QMediaMetaData>
-#include<QImage>
+#include <QImage>
 #include "localplaylist.h"
 Q_DECLARE_LOGGING_CATEGORY(mediaPlayer);
 
@@ -32,8 +32,8 @@ class AudioPlayer : public QObject
     Q_PROPERTY(QString errorString READ getErrorString   NOTIFY errorOccurred FINAL)
     //
     Q_PROPERTY(LocalPlaylist* local READ getLocalPlaylist CONSTANT)
-    Q_PROPERTY(bool canGoNext READ getCanGoNext  NOTIFY navigationChanged );
-    Q_PROPERTY(bool canGoPrev READ getCanGoPrev NOTIFY navigationChanged );
+    Q_PROPERTY(bool canGoNext READ getCanGoNext  NOTIFY navigationChanged )
+    Q_PROPERTY(bool canGoPrev READ getCanGoPrev NOTIFY navigationChanged )
 
 public:
     explicit AudioPlayer(QObject *parent = nullptr);
@@ -52,7 +52,7 @@ public:
     QString getErrorString() const;
     LocalPlaylist *getLocalPlaylist()const;
     bool getCanGoNext() const;
-    bool getGetGoPrev()const;
+    bool getCanGoPrev()const;
     ////////setters
     void setPosition(qint64 position_ms);
     void setMuteState(bool mute_state);

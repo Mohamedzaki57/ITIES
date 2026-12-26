@@ -20,7 +20,7 @@ AudioPlayer::AudioPlayer(QObject *parent): QObject{parent}
     addSource(m_localPlaylist);
     ////new source
 
-    //connect(this,&AudioPlayer::sourceChanged,this,&AudioPlayer::navigationChanged);
+    connect(this,&AudioPlayer::sourceChanged,this,&AudioPlayer::navigationChanged);
     //errors
     connect(m_mediaPlayer ,&QMediaPlayer::errorOccurred ,this,[this](QMediaPlayer::Error err){
         if(err!=QMediaPlayer::NoError){
@@ -131,7 +131,7 @@ bool AudioPlayer::getCanGoNext() const
     return m_active->conGoNext();
 }
 
-bool AudioPlayer::getGetGoPrev() const
+bool AudioPlayer::getCanGoPrev() const
 {
     return m_active->canGoPrevious();
 

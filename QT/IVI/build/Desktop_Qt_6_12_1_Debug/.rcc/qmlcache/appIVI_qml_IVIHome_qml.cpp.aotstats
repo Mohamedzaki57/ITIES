@@ -42,7 +42,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "notify",
-                            "line": 15,
+                            "line": 18,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -50,7 +50,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "running",
-                            "line": 22,
+                            "line": 25,
                             "message": ""
                         },
                         {
@@ -58,7 +58,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "onTriggered",
-                            "line": 23,
+                            "line": 26,
                             "message": "Cannot generate efficient code for LoadClosure"
                         },
                         {
@@ -66,7 +66,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "size",
-                            "line": 30,
+                            "line": 33,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -74,7 +74,7 @@
                             "column": 15,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 31,
+                            "line": 34,
                             "message": ""
                         },
                         {
@@ -82,7 +82,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 32,
+                            "line": 35,
                             "message": ""
                         },
                         {
@@ -90,7 +90,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 35,
+                            "line": 38,
                             "message": ""
                         },
                         {
@@ -98,7 +98,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 33,
+                            "line": 36,
                             "message": ""
                         },
                         {
@@ -106,7 +106,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 34,
+                            "line": 37,
                             "message": ""
                         },
                         {
@@ -114,7 +114,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 45,
+                            "line": 48,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -122,7 +122,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 46,
+                            "line": 49,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -130,7 +130,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 47,
+                            "line": 50,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -138,7 +138,7 @@
                             "column": 15,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 48,
+                            "line": 51,
                             "message": ""
                         },
                         {
@@ -146,7 +146,7 @@
                             "column": 15,
                             "durationMicroseconds": 0,
                             "functionName": "scale",
-                            "line": 66,
+                            "line": 69,
                             "message": ""
                         },
                         {
@@ -154,7 +154,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 49,
+                            "line": 52,
                             "message": ""
                         },
                         {
@@ -162,7 +162,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 53,
+                            "line": 56,
                             "message": ""
                         },
                         {
@@ -170,7 +170,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "size",
-                            "line": 54,
+                            "line": 57,
                             "message": ""
                         },
                         {
@@ -178,7 +178,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 52,
+                            "line": 55,
                             "message": ""
                         },
                         {
@@ -186,7 +186,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 59,
+                            "line": 62,
                             "message": ""
                         },
                         {
@@ -194,7 +194,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 60,
+                            "line": 63,
                             "message": ""
                         },
                         {
@@ -202,7 +202,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 61,
+                            "line": 64,
                             "message": ""
                         },
                         {
@@ -210,7 +210,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 58,
+                            "line": 61,
                             "message": ""
                         },
                         {
@@ -218,7 +218,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 62,
+                            "line": 65,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -226,7 +226,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 63,
+                            "line": 66,
                             "message": ""
                         },
                         {
@@ -234,7 +234,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "gesturePolicy",
-                            "line": 70,
+                            "line": 73,
                             "message": ""
                         },
                         {
@@ -242,7 +242,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "onTapped",
-                            "line": 71,
+                            "line": 74,
                             "message": ""
                         },
                         {
@@ -250,7 +250,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 82,
+                            "line": 85,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -258,7 +258,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 104,
+                            "line": 107,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -266,7 +266,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 100,
+                            "line": 103,
                             "message": ""
                         },
                         {
@@ -274,7 +274,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 101,
+                            "line": 104,
                             "message": ""
                         },
                         {
@@ -282,7 +282,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 102,
+                            "line": 105,
                             "message": ""
                         },
                         {
@@ -290,7 +290,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 109,
+                            "line": 112,
                             "message": ""
                         },
                         {
@@ -298,7 +298,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 111,
+                            "line": 114,
                             "message": ""
                         },
                         {
@@ -306,7 +306,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 107,
+                            "line": 110,
                             "message": ""
                         },
                         {
@@ -314,7 +314,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "gesturePolicy",
-                            "line": 116,
+                            "line": 119,
                             "message": ""
                         },
                         {
@@ -322,7 +322,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "onTapped",
-                            "line": 117,
+                            "line": 120,
                             "message": ""
                         },
                         {
@@ -330,7 +330,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 124,
+                            "line": 127,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -338,7 +338,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 121,
+                            "line": 124,
                             "message": ""
                         },
                         {
@@ -346,7 +346,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "leftMargin",
-                            "line": 122,
+                            "line": 125,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -354,7 +354,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 123,
+                            "line": 126,
                             "message": ""
                         },
                         {
@@ -362,7 +362,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 128,
+                            "line": 131,
                             "message": ""
                         },
                         {
@@ -370,7 +370,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "size",
-                            "line": 129,
+                            "line": 132,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -378,7 +378,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 127,
+                            "line": 130,
                             "message": ""
                         },
                         {
@@ -386,7 +386,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 134,
+                            "line": 137,
                             "message": ""
                         },
                         {
@@ -394,7 +394,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 133,
+                            "line": 136,
                             "message": ""
                         },
                         {
@@ -402,7 +402,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "size",
-                            "line": 143,
+                            "line": 146,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -410,7 +410,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 140,
+                            "line": 143,
                             "message": ""
                         },
                         {
@@ -418,7 +418,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "rightMargin",
-                            "line": 141,
+                            "line": 144,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -426,7 +426,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 142,
+                            "line": 145,
                             "message": ""
                         },
                         {
@@ -434,7 +434,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 149,
+                            "line": 152,
                             "message": ""
                         },
                         {
@@ -442,7 +442,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 148,
+                            "line": 151,
                             "message": ""
                         },
                         {
@@ -450,7 +450,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 158,
+                            "line": 161,
                             "message": ""
                         },
                         {
@@ -458,7 +458,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 159,
+                            "line": 162,
                             "message": ""
                         },
                         {
@@ -466,7 +466,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 160,
+                            "line": 163,
                             "message": ""
                         },
                         {
@@ -474,7 +474,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 161,
+                            "line": 164,
                             "message": ""
                         },
                         {
@@ -482,7 +482,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 170,
+                            "line": 173,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -490,7 +490,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 168,
+                            "line": 171,
                             "message": ""
                         },
                         {
@@ -498,7 +498,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "margins",
-                            "line": 169,
+                            "line": 172,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -506,7 +506,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "onItemClicked",
-                            "line": 176,
+                            "line": 179,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -514,7 +514,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "onItemClicked",
-                            "line": 176,
+                            "line": 179,
                             "message": ""
                         },
                         {
@@ -522,7 +522,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
-                            "line": 175,
+                            "line": 178,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -530,7 +530,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 182,
+                            "line": 185,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -538,7 +538,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "onHeaderClicked",
-                            "line": 192,
+                            "line": 195,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -546,7 +546,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 195,
+                            "line": 198,
                             "message": ""
                         },
                         {
@@ -554,7 +554,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "gesturePolicy",
-                            "line": 198,
+                            "line": 201,
                             "message": ""
                         },
                         {
@@ -562,7 +562,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "onTapped",
-                            "line": 199,
+                            "line": 202,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -570,7 +570,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 206,
+                            "line": 209,
                             "message": ""
                         },
                         {
@@ -578,7 +578,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 205,
+                            "line": 208,
                             "message": ""
                         },
                         {
@@ -586,7 +586,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 211,
+                            "line": 214,
                             "message": ""
                         },
                         {
@@ -594,7 +594,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 216,
+                            "line": 219,
                             "message": ""
                         },
                         {
@@ -602,7 +602,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 217,
+                            "line": 220,
                             "message": ""
                         },
                         {
@@ -610,7 +610,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 218,
+                            "line": 221,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -618,7 +618,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 224,
+                            "line": 227,
                             "message": ""
                         },
                         {
@@ -626,7 +626,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "maskSource",
-                            "line": 226,
+                            "line": 229,
                             "message": ""
                         },
                         {
@@ -634,7 +634,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 223,
+                            "line": 226,
                             "message": ""
                         },
                         {
@@ -642,7 +642,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 237,
+                            "line": 240,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -650,7 +650,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 233,
+                            "line": 236,
                             "message": ""
                         },
                         {
@@ -658,7 +658,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "leftMargin",
-                            "line": 234,
+                            "line": 237,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -666,7 +666,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 235,
+                            "line": 238,
                             "message": ""
                         },
                         {
@@ -674,7 +674,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "bottomMargin",
-                            "line": 236,
+                            "line": 239,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -682,7 +682,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 241,
+                            "line": 244,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -690,7 +690,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 246,
+                            "line": 249,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -698,7 +698,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 251,
+                            "line": 254,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -706,7 +706,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "onHeaderClicked",
-                            "line": 267,
+                            "line": 270,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -714,7 +714,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 270,
+                            "line": 273,
                             "message": ""
                         },
                         {
@@ -722,7 +722,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "margins",
-                            "line": 271,
+                            "line": 274,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -730,7 +730,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 276,
+                            "line": 279,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -738,7 +738,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 275,
+                            "line": 278,
                             "message": ""
                         },
                         {
@@ -746,7 +746,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "gesturePolicy",
-                            "line": 278,
+                            "line": 281,
                             "message": ""
                         },
                         {
@@ -754,7 +754,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "onTapped",
-                            "line": 279,
+                            "line": 282,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -762,7 +762,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 285,
+                            "line": 288,
                             "message": ""
                         },
                         {
@@ -770,7 +770,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 286,
+                            "line": 289,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -778,7 +778,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 287,
+                            "line": 290,
                             "message": ""
                         },
                         {
@@ -786,7 +786,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 293,
+                            "line": 296,
                             "message": ""
                         },
                         {
@@ -794,7 +794,7 @@
                             "column": 46,
                             "durationMicroseconds": 0,
                             "functionName": "baseline",
-                            "line": 291,
+                            "line": 294,
                             "message": ""
                         },
                         {
@@ -802,7 +802,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 294,
+                            "line": 297,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -810,7 +810,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 295,
+                            "line": 298,
                             "message": ""
                         },
                         {
@@ -818,7 +818,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 303,
+                            "line": 306,
                             "message": ""
                         },
                         {
@@ -826,7 +826,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 301,
+                            "line": 304,
                             "message": ""
                         },
                         {
@@ -834,7 +834,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 304,
+                            "line": 307,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -842,7 +842,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 311,
+                            "line": 314,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -850,7 +850,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 309,
+                            "line": 312,
                             "message": ""
                         },
                         {
@@ -858,7 +858,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
-                            "line": 310,
+                            "line": 313,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -866,7 +866,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 313,
+                            "line": 316,
                             "message": "Cannot load property length from IVIHome::eqLevels with type QVariant."
                         },
                         {
@@ -874,7 +874,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 318,
+                            "line": 321,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -882,7 +882,7 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 317,
+                            "line": 320,
                             "message": ""
                         },
                         {
@@ -890,7 +890,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 321,
+                            "line": 324,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type IVIHome::eqLevels with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -898,7 +898,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 324,
+                            "line": 327,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -906,7 +906,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 325,
+                            "line": 328,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -914,7 +914,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 326,
+                            "line": 329,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -922,7 +922,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 327,
+                            "line": 330,
                             "message": ""
                         },
                         {
@@ -930,7 +930,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 340,
+                            "line": 343,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -938,7 +938,7 @@
                             "column": 46,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 339,
+                            "line": 342,
                             "message": ""
                         },
                         {
@@ -946,7 +946,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "iconSize",
-                            "line": 344,
+                            "line": 347,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -954,7 +954,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 345,
+                            "line": 348,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -962,7 +962,7 @@
                             "column": 56,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 342,
+                            "line": 345,
                             "message": ""
                         },
                         {
@@ -970,7 +970,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 349,
+                            "line": 352,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -978,30 +978,6 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 350,
-                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 42,
-                            "durationMicroseconds": 0,
-                            "functionName": "iconSize",
-                            "line": 351,
-                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 41,
-                            "durationMicroseconds": 0,
-                            "functionName": "iconSrc",
-                            "line": 352,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 43,
-                            "durationMicroseconds": 0,
-                            "functionName": "onClicked",
                             "line": 353,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
@@ -1010,7 +986,31 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "iconSize",
-                            "line": 361,
+                            "line": 354,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "iconSrc",
+                            "line": 355,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 43,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 356,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 0,
+                            "functionName": "iconSize",
+                            "line": 364,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -1018,7 +1018,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 362,
+                            "line": 365,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -1026,7 +1026,7 @@
                             "column": 56,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 359,
+                            "line": 362,
                             "message": ""
                         },
                         {
@@ -1034,7 +1034,383 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "onHeaderClicked",
-                            "line": 377,
+                            "line": 380,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 387,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 388,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "fillMode",
+                            "line": 390,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 391,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "left",
+                            "line": 383,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "leftMargin",
+                            "line": 384,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "top",
+                            "line": 385,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "topMargin",
+                            "line": 386,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "gesturePolicy",
+                            "line": 394,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTapped",
+                            "line": 395,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 405,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 406,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "fillMode",
+                            "line": 408,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 409,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "right",
+                            "line": 401,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "rightMargin",
+                            "line": 402,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "top",
+                            "line": 403,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "topMargin",
+                            "line": 404,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "gesturePolicy",
+                            "line": 412,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTapped",
+                            "line": 413,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "spacing",
+                            "line": 423,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "left",
+                            "line": 419,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "right",
+                            "line": 420,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "bottom",
+                            "line": 421,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "margins",
+                            "line": 422,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 429,
+                            "message": "Cannot generate efficient code for lookup of function property."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 430,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "pixelSize",
+                            "line": 431,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "weight",
+                            "line": 432,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 438,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 46,
+                            "durationMicroseconds": 0,
+                            "functionName": "baseline",
+                            "line": 436,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "pixelSize",
+                            "line": 439,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 448,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "preferredHeight",
+                            "line": 447,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "iconSrc",
+                            "line": 454,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 0,
+                            "functionName": "iconSize",
+                            "line": 455,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 456,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalAlignment",
+                            "line": 463,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 464,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 465,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 467,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "pixelSize",
+                            "line": 466,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "gesturePolicy",
+                            "line": 470,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTapped",
+                            "line": 471,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "iconSrc",
+                            "line": 478,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 0,
+                            "functionName": "iconSize",
+                            "line": 479,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 480,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -1042,16 +1418,248 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 384,
+                            "line": 494,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 495,
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
-                            "line": 383,
+                            "line": 493,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 496,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 497,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 499,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "margins",
+                            "line": 500,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "model",
+                            "line": 503,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 57,
+                            "durationMicroseconds": 0,
+                            "functionName": "selected",
+                            "line": 515,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "radius",
+                            "line": 520,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 521,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 42,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 519,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 42,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 522,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 523,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "spacing",
+                            "line": 533,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 46,
+                            "durationMicroseconds": 0,
+                            "functionName": "centerIn",
+                            "line": 532,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 0,
+                            "functionName": "size",
+                            "line": 536,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "source",
+                            "line": 537,
+                            "message": "Cannot load property icon from (component in /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/IVI/qml/IVIHome.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 58,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalCenter",
+                            "line": 535,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 542,
+                            "message": "Cannot load property label from (component in /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/IVI/qml/IVIHome.qml)::modelData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 543,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 58,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalCenter",
+                            "line": 541,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "pixelSize",
+                            "line": 544,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 550,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 551,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 552,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 553,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 0,
+                            "functionName": "right",
+                            "line": 548,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 52,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 549,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 0,
+                            "functionName": "gesturePolicy",
+                            "line": 557,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTapped",
+                            "line": 558,
+                            "message": "Cannot load property label from (component in /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/IVI/qml/IVIHome.qml)::modelData with type QVariant."
                         }
                     ],
                     "filePath": "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/IVI/qml/IVIHome.qml"

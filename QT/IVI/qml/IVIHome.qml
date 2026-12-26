@@ -12,6 +12,9 @@ Rectangle {
     //App
     property bool playing: true
     property var eqLevels:[2,3,4,5,3,2,5,4,2,3,2,1]
+    property real temperature:22
+    property bool hvac_mode_auto:true
+    property int currentTab:0
     function notify(message){
         console.log("[IVI]"+message)
     }
@@ -375,6 +378,113 @@ Rectangle {
                 title:"HVAC"
                 iconSrc:"../icons/snow.svg"
                 onHeaderClicked:home.notify("HVAC Card Opened")
+
+                Image{
+                    anchors.left:parent.left
+                    anchors.leftMargin:Theme.dp(20)
+                    anchors.top:parent.top
+                    anchors.topMargin:Theme.dp(40)
+                    width:parent.width*0.5
+                    height:width*0.5
+                    source:"../images/Mountain View Wallpaper, Living Room Interior Wallpaper, Cozy Home.jpeg"
+                    fillMode:Image.PreserveAspectFit
+                    opacity:airTap.pressed?0.6:1.0
+                    TapHandler{
+                        id:airTap
+                        gesturePolicy:TapHandler.ReleaseWithinBounds
+                        onTapped:home.notify("HVAC:Air_Flow direction")
+
+                    }
+                }
+            //======= seat ========
+                Image{
+                    anchors.right:parent.right
+                    anchors.rightMargin:Theme.dp(15)
+                    anchors.top:parent.top
+                    anchors.topMargin:Theme.dp(15)
+                    width:Theme.dp(220)
+                    height:width
+                    source:"../images/Mountain View Wallpaper, Living Room Interior Wallpaper, Cozy Home.jpeg"
+                    fillMode:Image.PreserveAspectFit
+                    opacity:seatTap.pressed?0.6 : 1.0
+                    TapHandler{
+                        id:seatTap
+                        gesturePolicy:TapHandler.ReleaseWithinBounds
+                        onTapped:home.notify("HVAC : Seat Setting")
+                    }
+                }
+
+                //====== Temperature ========
+                ColumnLayout{
+                    anchors.left:parent.left
+                    anchors.right:parent.right
+                    anchors.bottom:parent.bottom
+                    anchors.margins:Theme.dp(25)
+                    spacing:Theme.dp(17)
+
+                    Row{
+                        spacing:8
+                        Text{
+                            id:tempText
+                            text:home.temperature%1===0 ? home.temperature:home.temperature.toString
+                            color:Theme.textColor
+                            font.pixelSize:Theme.dp(80)
+                            font.weight:Font.DemiBold
+                        }
+
+                        Text{
+                            anchors.baseline:tempText.baseline
+                            text:qsTr("℃")
+                            color:Theme.textColor
+                            font.pixelSize:Theme.dp(40)
+
+
+
+                        }
+                    }
+                    Rectangle{
+                        Layout.fillWidth:true
+                        Layout.preferredHeight:Theme.dp(2)
+                        color:Theme.card
+
+                    }
+                    RowLayout{
+                        Layout.fillWidth:true
+                        CircleButton{
+                            iconSrc:Theme.icon("remove")
+                            iconSize:Theme.dp(35)
+                            onClicked:{
+                                home.temperature=Math.max(16,home.temperature-1)
+                                home.notify("Temperature"+home.temperature+"℃")
+                            }
+                        }
+                        Text{
+                            Layout.fillWidth:true
+                            horizontalAlignment:Text.AlignHCenter
+                            text:home.hvac_mode_auto?"Auto":"Manual"
+                            color:Theme.textColor
+                            font.pixelSize:Theme.dp(35)
+                            opacity:autoTap.pressed?0.5:1.0
+                            TapHandler{
+                                id:autoTap
+                                gesturePolicy:TapHandler.ReleaseWithinBounds
+                                onTapped:{
+                                    home.notify("HVAC:Auto Mode")
+                                    home.hvac_mode_auto=!(home.hvac_mode_auto)
+                                }
+                            }
+                        }
+                        CircleButton{
+                            iconSrc:Theme.icon("add")
+                            iconSize:Theme.dp(35)
+                            onClicked:{
+                                home.temperature=Math.min(30,home.temperature+1)
+                                home.notify("Temperature"+home.temperature+"℃")
+
+                            }
+                        }
+                    }
+                }
             }
         }
 
@@ -382,8 +492,80 @@ Rectangle {
             Layout.fillWidth:true
             Layout.preferredHeight:Theme.dp(120)
             radius:Theme.dp(30)
-            color:"#24426F"
-            border.width:2
+            color:Theme.headCard2
+            border.width:Theme.dp(2)
+            border.color:Theme.card
+            RowLayout{
+                anchors.fill:parent
+                anchors.margins:Theme.dp(5)
+                spacing:0
+                Repeater{
+                    model:[
+                    {label:"Home",icon:"../icons/setting.svg"},
+                        {label:"Navigation",icon:"../icons/setting.svg"},
+                        {label:"Media",icon:"../icons/setting.svg"},
+                        {label:"Phone",icon:"../icons/setting.svg"},
+                        {label:"settings",icon:"../icons/setting.svg"}
+                    ]
+
+                    delegate:Item{
+                        id:tab
+                        required property var modelData
+                        required property int index
+                        readonly property bool selected:home.currentTab===index
+                        Layout.fillWidth:true
+                        Layout.fillHeight:true
+                        Rectangle{
+                            anchors.fill:parent
+                            radius:Theme.dp(24)
+                            visible:tab.selected
+                            border.color:Theme.borders
+                            border.width:Theme.dp(2)
+                            gradient:Gradient{
+                                GradientStop{position:0.0; color:"#1F6fE0"}
+                                GradientStop{position:1.0; color:"#0D3A8C"}
+
+
+                            }
+                        }
+                        Column{
+                            anchors.centerIn:parent
+                            spacing:Theme.dp(5)
+                            Icon{
+                                anchors.horizontalCenter:parent.horizontalCenter
+                                size:Theme.dp(50)
+                                source:tab.modelData.icon
+
+                            }
+                            Text{
+                                anchors.horizontalCenter:parent.horizontalCenter
+                                text:tab.modelData.label
+                                color:Theme.textColor
+                                font.pixelSize:Theme.dp(25)
+                            }
+                        }
+                        Rectangle{
+                            anchors.right:parent.right
+                            anchors.verticalCenter:parent.verticalCenter
+                            width:Theme.dp(1)
+                            height:parent.height*0.5
+                            color:Theme.textColor
+                            visible:tab.index<4 && !tab.selected
+                        }
+
+                        TapHandler{
+                            gesturePolicy:TapHandler.ReleaseWithinBounds
+                            onTapped:{
+                                home.currentTab=tab.index
+                                home.notify(tab.modelData.label+"tab selected")
+                            }
+
+                        }
+                    }
+
+
+                }
+            }
         }
     }
 }

@@ -30,7 +30,7 @@ QtObject{
     readonly property color btnnpress_c: "#5B6BB0"
     readonly property color btnzpress_c: "#5B6BB0"
     readonly property color headCard1: "#14243f"
-    readonly property color headCard2: "#0b1528"
+    readonly property color headCard2: "#0B1528"
     readonly property color card: "#24426F"
 
 

@@ -11,7 +11,7 @@ set(OLD_GLOB
   "icons/bluetooth_on.svg"
   "icons/bluetoothconnected.svg"
   "icons/call.svg"
-  "icons/call_35dp_661058_FILL0_wght400_GRAD0_opsz40.svg"
+  "icons/call2.svg"
   "icons/location.svg"
   "icons/mode.svg"
   "icons/music.svg"

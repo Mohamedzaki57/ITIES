@@ -1,8 +1,10 @@
 module IVI
-export 254.254
+export 1.0
 typeinfo appIVI.qmltypes
 prefer :/qt/qml/IVI/
-Main 254.0 Main.qml
-Theme 254.0 qml/Theme.qml
+Main 1.0 Main.qml
+singleton Theme 1.0 qml/Theme.qml
+TopStatucbar 1.0 qml/TopStatucbar.qml
+IVIHome 1.0 qml/IVIHome.qml
 depends QtQuick
 

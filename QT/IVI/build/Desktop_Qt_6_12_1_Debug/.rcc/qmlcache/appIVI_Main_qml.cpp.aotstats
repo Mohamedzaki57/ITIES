@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 0,
                             "column": 11,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 2000,
                             "functionName": "color",
                             "line": 14,
                             "message": ""

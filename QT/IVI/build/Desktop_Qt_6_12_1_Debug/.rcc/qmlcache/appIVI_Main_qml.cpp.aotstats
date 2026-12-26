@@ -1,0 +1,39 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 11,
+                            "durationMicroseconds": 1000,
+                            "functionName": "color",
+                            "line": 14,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 16,
+                            "durationMicroseconds": 0,
+                            "functionName": "target",
+                            "line": 18,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 15,
+                            "durationMicroseconds": 0,
+                            "functionName": "value",
+                            "line": 20,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/IVI/Main.qml"
+                }
+            ],
+            "moduleId": "IVI(appIVI)"
+        }
+    ]
+}

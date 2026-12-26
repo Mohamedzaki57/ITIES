@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/qt/qml/IVI/">
+    <file alias="Main.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/IVI/Main.qml</file>
+    <file alias="qml/Theme.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/IVI/qml/Theme.qml</file>
+  </qresource>
+</RCC>
+

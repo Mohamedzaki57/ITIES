@@ -1,0 +1,12 @@
+--resource
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_IVI.qrc
+--resource
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0.qrc
+--resource
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_res_0.qrc
+--resource
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc
+/qt/qml/IVI/Main.qml
+/qt/qml/IVI/qml/Theme.qml
+/qt/qml/IVI/qml/TopStatucbar.qml
+/qt/qml/IVI/qml/IVIHome.qml

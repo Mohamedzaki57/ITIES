@@ -1,0 +1,13 @@
+<RCC>
+  <qresource prefix="/qt/qml/MediaPlayer/">
+    <file alias="Main.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/Main.qml</file>
+    <file alias="qml/Theme.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/Theme.qml</file>
+    <file alias="qml/IconButton.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/IconButton.qml</file>
+    <file alias="qml/TransportControls.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/TransportControls.qml</file>
+    <file alias="qml/NowPlaying.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/NowPlaying.qml</file>
+    <file alias="qml/ProgressRow.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/ProgressRow.qml</file>
+    <file alias="qml/VolumeControl.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/VolumeControl.qml</file>
+    <file alias="qml/ControlBar.qml">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/ControlBar.qml</file>
+  </qresource>
+</RCC>
+

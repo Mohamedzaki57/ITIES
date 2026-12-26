@@ -1,0 +1,14 @@
+module MediaPlayer
+export 1.0
+typeinfo appMediaPlayer.qmltypes
+prefer :/qt/qml/MediaPlayer/
+Main 1.0 Main.qml
+singleton Theme 1.0 qml/Theme.qml
+IconButton 1.0 qml/IconButton.qml
+TransportControls 1.0 qml/TransportControls.qml
+NowPlaying 1.0 qml/NowPlaying.qml
+ProgressRow 1.0 qml/ProgressRow.qml
+VolumeControl 1.0 qml/VolumeControl.qml
+ControlBar 1.0 qml/ControlBar.qml
+depends QtQuick
+

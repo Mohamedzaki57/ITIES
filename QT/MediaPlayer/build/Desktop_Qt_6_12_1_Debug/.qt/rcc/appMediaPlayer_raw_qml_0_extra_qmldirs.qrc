@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/MediaPlayer/">
+    <file alias="qml/qmldir">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/MediaPlayer/qml/qmldir</file>
+  </qresource>
+</RCC>
+

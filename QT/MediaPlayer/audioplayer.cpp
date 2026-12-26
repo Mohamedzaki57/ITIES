@@ -13,19 +13,37 @@ AudioPlayer::AudioPlayer(QObject *parent): QObject{parent}
     connect(m_mediaPlayer ,&QMediaPlayer::durationChanged ,this,&AudioPlayer::durationChanged);
     connect(m_mediaPlayer ,&QMediaPlayer::playingChanged ,this,&AudioPlayer::playingStateChanged);
     connect(m_audioOutput ,&QAudioOutput::mutedChanged ,this,&AudioPlayer::muteStateChanged);
+    connect(m_audioOutput ,&QAudioOutput::volumeChanged ,this,&AudioPlayer::volumeChanged);
 
+    m_localPlaylist=new LocalPlaylist(this);
+    m_active =m_localPlaylist;
+    addSource(m_localPlaylist);
+    ////new source
+
+    //connect(this,&AudioPlayer::sourceChanged,this,&AudioPlayer::navigationChanged);
     //errors
     connect(m_mediaPlayer ,&QMediaPlayer::errorOccurred ,this,[this](QMediaPlayer::Error err){
-        if(err==QMediaPlayer::NoError) return;
-        m_errorString=m_mediaPlayer->errorString();
-        qCWarning(mediaPlayer)<<"playback Error:"<<m_errorString;
-        emit errorOccurred();
+        if(err!=QMediaPlayer::NoError){
+            m_errorString=m_mediaPlayer->errorString();
+            m_active->mediaError(err,m_errorString);
+
+        }
+
     });
+
+    connect(m_mediaPlayer ,&QMediaPlayer::positionChanged ,this,[this](qint64 position){
+        m_active->positionChanged(position);
+    });
+
 
     ///metaData
     connect(m_mediaPlayer ,&QMediaPlayer::metaDataChanged , this,[this](){
         QMediaMetaData metaData =m_mediaPlayer->metaData();
         m_audioTitle=metaData.stringValue(QMediaMetaData::Title);
+        //if the title metaData not available
+        if(m_audioTitle.isEmpty()){
+            m_audioTitle=m_active->fallbackTitle();
+        }
         m_audioAuthor=metaData.stringValue(QMediaMetaData::Author);
         m_audioAlbum=metaData.stringValue(QMediaMetaData::AlbumTitle);
         m_audioType=metaData.stringValue(QMediaMetaData::Genre);
@@ -103,6 +121,22 @@ QString AudioPlayer::getErrorString() const
     return m_errorString;
 }
 
+LocalPlaylist *AudioPlayer::getLocalPlaylist() const
+{
+    return m_localPlaylist;
+}
+
+bool AudioPlayer::getCanGoNext() const
+{
+    return m_active->conGoNext();
+}
+
+bool AudioPlayer::getGetGoPrev() const
+{
+    return m_active->canGoPrevious();
+
+}
+
 void AudioPlayer::setPosition(qint64 position_ms)
 {
     if(position_ms < 0 || position_ms>getDuration())
@@ -131,9 +165,13 @@ void AudioPlayer::playPause()
 {
     if(getPlayingState())
     {
+        m_playRequested=true;
         m_mediaPlayer->pause();
+
     }
     else{
+
+        m_playRequested=false;
 
         m_mediaPlayer->play();
     }
@@ -141,7 +179,20 @@ void AudioPlayer::playPause()
 
 void AudioPlayer::stop()
 {
+    m_active->stopped();
+    m_playRequested=false;
     m_mediaPlayer->stop();
+}
+
+void AudioPlayer::next()
+{
+    m_active->next();
+
+}
+
+void AudioPlayer::previous()
+{
+    m_active->previous();
 }
 
 QString AudioPlayer::formateTime(qint64 ms) const
@@ -165,4 +216,79 @@ QString AudioPlayer::formateTime(qint64 ms) const
             .arg(seconds,2,10,QChar('0'));
     }
 
+}
+
+void AudioPlayer::addSource(PlaybackSource *source)
+{
+  //1.connect loadReq with Src load
+    connect(source,&PlaybackSource::loadRequested,this ,
+          [this,source](const QUrl &url ,PlaybackSource::Start start )
+          {
+      load(source ,url,start);
+  });
+
+  connect(source,&PlaybackSource::stopRequested,this,[this](){m_mediaPlayer->stop();});
+
+    connect(source,&PlaybackSource::errorOccurred,this,&AudioPlayer::showErr);
+  connect(source ,&PlaybackSource::navigationChanged,this,[this,source]{
+        if(source==m_active){
+        emit navigationChanged();
+        }
+    });
+}
+
+///source ask to play URL , becomes the active one
+/// Switch to new audio source ,clear any old data of old audio source
+/// load new URL  --->stop old track
+/// play Now,Wait,Keep
+void AudioPlayer::load(PlaybackSource *source, const QUrl &url, PlaybackSource::Start start)
+{
+    if(source!=m_active){
+        PlaybackSource*oldSrc=m_active;
+        m_active=source;
+        oldSrc->deactivate();
+        emit sourceChanged();
+    }
+    clearMediaMetaDate();
+    m_mediaPlayer->stop();
+    if(m_mediaPlayer->source()==url)
+    {
+        m_mediaPlayer->setSource(url);
+
+    }
+    m_mediaPlayer->setSource(url);
+
+    switch (start) {
+    case PlaybackSource::Start::Now:
+        m_playRequested=true;
+        break;
+     case PlaybackSource::Start::Wait:
+        m_playRequested=true;
+         break;
+     case PlaybackSource::Start::KeepUserChoise:
+
+         break  ;
+
+    default:
+        break;
+
+    }
+}
+
+void AudioPlayer::showErr(const QString &message)
+{
+
+    m_errorString=message;
+    emit errorOccurred();
+}
+
+void AudioPlayer::clearMediaMetaDate()
+{
+
+    m_audioTitle.clear();
+    m_audioAlbum.clear();
+    m_audioAuthor.clear();
+    m_audioType.clear();
+    // m_audioImg.clear();
+    emit metaDataChanged();
 }

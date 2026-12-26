@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 2,
                             "column": 42,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 2000,
                             "functionName": "tranportShift",
                             "line": 7,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
@@ -30,11 +30,35 @@
                             "message": ""
                         },
                         {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "onOpenFolder",
+                            "line": 17,
+                            "message": "Type const QMetaObject does not have a property openFolder for calling"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "left",
+                            "line": 15,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 16,
+                            "message": ""
+                        },
+                        {
                             "codegenResult": 0,
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "player",
-                            "line": 18,
+                            "line": 28,
                             "message": ""
                         },
                         {
@@ -42,7 +66,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 16,
+                            "line": 26,
                             "message": ""
                         },
                         {
@@ -50,7 +74,7 @@
                             "column": 46,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenterOffset",
-                            "line": 17,
+                            "line": 27,
                             "message": ""
                         },
                         {
@@ -58,7 +82,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 24,
+                            "line": 34,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -66,7 +90,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "player",
-                            "line": 25,
+                            "line": 35,
                             "message": ""
                         },
                         {
@@ -74,7 +98,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 22,
+                            "line": 32,
                             "message": ""
                         },
                         {
@@ -82,7 +106,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 23,
+                            "line": 33,
                             "message": ""
                         }
                     ],

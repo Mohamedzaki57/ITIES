@@ -10,6 +10,16 @@ Item {
     readonly property real volumeWidth:
         (width-transport.width)/2+tranportShift-volumeGap
 
+    signal openFolder()
+    SourceButtons{
+        anchors.left:parent.left
+        anchors.verticalCenter:parent.verticalCenter
+        onOpenFolder:{
+            ControlBar.openFolder()
+
+        }
+    }
+
         TransportControls{
 
               id:transport

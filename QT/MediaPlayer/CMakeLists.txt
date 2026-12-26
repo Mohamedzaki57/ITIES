@@ -41,6 +41,7 @@ qt_add_qml_module(
     qml/ProgressRow.qml
     qml/VolumeControl.qml
     qml/ControlBar.qml
+    qml/SourceButtons.qml
   RESOURCES
   ${ICON_FILES}
   SOURCES

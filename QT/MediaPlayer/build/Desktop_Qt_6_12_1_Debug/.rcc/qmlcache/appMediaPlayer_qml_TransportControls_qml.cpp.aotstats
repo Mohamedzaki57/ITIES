@@ -15,23 +15,31 @@
                         },
                         {
                             "codegenResult": 2,
-                            "column": 17,
+                            "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 10,
+                            "line": 11,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
-                            "codegenResult": 0,
-                            "column": 20,
+                            "codegenResult": 2,
+                            "column": 19,
                             "durationMicroseconds": 0,
-                            "functionName": "onClicked",
-                            "line": 11,
-                            "message": ""
+                            "functionName": "enabled",
+                            "line": 12,
+                            "message": "Cannot load property canGoPrev from TransportControls::player with type AudioPlayer."
                         },
                         {
                             "codegenResult": 2,
-                            "column": 18,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 13,
+                            "message": "Type TransportControls::player with type AudioPlayer does not have a property previous for calling"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "source",
                             "line": 19,
@@ -44,6 +52,46 @@
                             "functionName": "onClicked",
                             "line": 20,
                             "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 0,
+                            "functionName": "source",
+                            "line": 28,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 20,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 29,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 0,
+                            "functionName": "source",
+                            "line": 37,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 19,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 38,
+                            "message": "Cannot load property canGoNext from TransportControls::player with type AudioPlayer."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 39,
+                            "message": "Type TransportControls::player with type AudioPlayer does not have a property Next for calling"
                         }
                     ],
                     "filePath": "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/TransportControls.qml"

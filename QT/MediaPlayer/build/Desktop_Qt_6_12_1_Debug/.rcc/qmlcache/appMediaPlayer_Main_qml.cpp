@@ -28,8 +28,11 @@ QQmlPrivate::AOTLookupValidation::LookupSignatures expectedLookupSignatures()
     using namespace Qt::StringLiterals;
     using namespace QQmlPrivate::AOTLookupValidation;
     return {
+        { Lookup{ Type{ u""_s, u"AudioPlayer"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"local"_s, u""_s }, PropertySignature{ Type{ u""_s, u"LocalPlaylist"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 11 } },
+        { Lookup{ Type{ u""_s, u"LocalPlaylist"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"loadFolder"_s, u""_s }, MethodSignature{ { u"folder_url"_s, }, { Type{ u""_s, u"void"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, Type{ u""_s, u"QString"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, }, 2, IsSignal::No } },
         { Lookup{ Type{ u""_s, u"QQuickAbstractDialog"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"open"_s, u""_s }, MethodSignature{ { }, { Type{ u""_s, u"void"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, }, 9, IsSignal::No } },
         { Lookup{ Type{ u""_s, u"QQuickColumnLayout"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"parent"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QQuickItem"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 0 } },
+        { Lookup{ Type{ u""_s, u"QQuickFolderDialog"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"selectedFolder"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QUrl"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 1 } },
         { Lookup{ Type{ u""_s, u"QWindow"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"height"_s, u""_s }, PropertySignature{ Type{ u""_s, u"int"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 6 } },
         { Lookup{ Type{ u""_s, u"QWindow"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"width"_s, u""_s }, PropertySignature{ Type{ u""_s, u"int"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 5 } },
         { Lookup{ Type{ u"MediaPlayer"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"accent"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QColor"_s, u"QQuickColorValueType"_s, QTypeRevision(), IsComposite::No, IsIC::No }, 8 } },
@@ -2004,6 +2007,135 @@ return;
 if (argv[0]) {
     *static_cast<double *>(argv[0]) = s.v2_2;
 }
+return;
+}
+ },{ 20, 0, [](QV4::ExecutableCompilationUnit *contextUnit, QMetaType *argTypes) {
+    struct { QV4::ExecutableCompilationUnit *compilationUnit; } c { contextUnit };
+    const auto *aotContext = &c;
+    Q_UNUSED(aotContext);
+    argTypes[0] = QMetaType();
+}, 
+    [](const QQmlPrivate::AOTCompiledContext *aotContext, void **argv) {
+Q_UNUSED(aotContext)
+Q_UNUSED(argv)
+// expression for onAccepted at line 65, column 9
+struct Storage : QQmlPrivate::AOTTrackedLocalsStorage {
+Storage(const QQmlPrivate::AOTCompiledContext *ctxt, void **a)   : aotContext(ctxt), argv(a) {}
+void markObjects(QV4::MarkStack *markStack) const final {    Q_UNUSED(markStack);
+    aotContext->mark(v2_1, markStack);
+    aotContext->mark(v2_11, markStack);
+    aotContext->mark(v2_3_v7_5, markStack);
+    aotContext->mark(v2_7_v10_9, markStack);
+}
+const QQmlPrivate::AOTCompiledContext *aotContext;
+void **argv;
+QObject *v2_1 = nullptr;
+QObject *v2_3_v7_5 = nullptr;
+QVariant v2_11;
+QVariant v2_7_v10_9;
+};
+Storage s(aotContext, argv);
+aotContext->setLocals(&s);
+// generate_CreateCallContext
+{
+{
+}
+// generate_LoadQmlContextPropertyLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(3);
+#endif
+while (!aotContext->loadContextIdLookup(39, &s.v2_1)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(3);
+#endif
+aotContext->initLoadContextIdLookup(39);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+return;
+}
+}
+{
+}
+// generate_GetLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(5);
+#endif
+while (!aotContext->getObjectLookup(40, s.v2_1, &s.v2_3_v7_5)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(5);
+#endif
+aotContext->initGetObjectLookup(40, s.v2_1);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+return;
+}
+}
+{
+}
+// generate_StoreReg
+{
+}
+// generate_LoadQmlContextPropertyLookup
+{
+QUrl retrieved;
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(9);
+#endif
+while (!aotContext->loadScopeObjectPropertyLookup(41, &retrieved)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(9);
+#endif
+aotContext->initLoadScopeObjectPropertyLookup(41);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+return;
+}
+}
+s.v2_7_v10_9 = QVariant::fromValue(std::move(retrieved));
+}
+{
+}
+// generate_StoreReg
+{
+}
+// generate_CallPropertyLookup
+{
+QVariant callResult;
+const auto doCall = [&]() {
+    void *args[] = {&callResult, &s.v2_7_v10_9};
+    return aotContext->callObjectPropertyLookup(42, s.v2_3_v7_5, args, 1);
+};
+const auto doInit = [&]() {
+    aotContext->initCallObjectPropertyLookupAsVariant(42, s.v2_3_v7_5);
+};
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(16);
+#endif
+while (!doCall()) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(16);
+#endif
+doInit();
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+return;
+}
+}
+s.v2_11 = std::move(callResult);
+aotContext->setImplicitDestructible(s.v2_11);
+}
+{
+}
+{
+}
+// generate_PopContext
+{}
+}
+{
+}
+{
+}
+// generate_Ret
 return;
 }
  },{ 0, 0, nullptr, nullptr }};

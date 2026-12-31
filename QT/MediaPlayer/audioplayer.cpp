@@ -47,18 +47,24 @@ AudioPlayer::AudioPlayer(QObject *parent): QObject{parent}
         m_audioAuthor=metaData.stringValue(QMediaMetaData::Author);
         m_audioAlbum=metaData.stringValue(QMediaMetaData::AlbumTitle);
         m_audioType=metaData.stringValue(QMediaMetaData::Genre);
+        m_audioAuthor=metaData.stringValue(QMediaMetaData::ContributingArtist);
+
+        m_audioImg = metaData.value(QMediaMetaData::CoverArtImage).value<QImage>();
+        // if (m_audioImg.isNull())
+        //     m_audioImg = metaData.value(QMediaMetaData::ThumbnailImage).value<QImage>();
         QByteArray pixelBytes;
         QBuffer buffer(&pixelBytes);
         m_audioImg.save(&buffer,"PNG");
         //we need to convert binary png bytes for string
         //we need to convert bytes to string (cast to string)
-        m_imgUrl=m_audioImg.isNull() ? QString():"data:image?png;base64,"+QString::fromLatin1(pixelBytes.toBase64());
+        m_imgUrl=m_audioImg.isNull() ? QString() : "data:image?png;base64,"+QString::fromLatin1(pixelBytes.toBase64());
 
         emit metaDataChanged();
         qCDebug(mediaPlayer)<<"Title :"<<m_audioTitle;
         qCDebug(mediaPlayer)<<"Author :"<<m_audioAuthor;
         qCDebug(mediaPlayer)<<"Album :"<<m_audioAlbum;
         qCDebug(mediaPlayer)<<"gerne :"<<m_audioType;
+        qCDebug(mediaPlayer)<<"image :"<<m_audioImg;
 
     });
 

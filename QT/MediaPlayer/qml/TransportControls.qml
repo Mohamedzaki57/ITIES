@@ -16,7 +16,7 @@ import QtQuick.Layouts
      }
 
      IconButton{
-         source:Theme.icon(transport.player.playing ? "pause" : "play")
+         source:Theme.icon(transport.player.playing ? "stop" : "play")
          onClicked:{
                  transport.player.playPause()
 

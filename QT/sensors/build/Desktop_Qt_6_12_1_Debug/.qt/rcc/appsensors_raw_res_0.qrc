@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/sensors/">
+    <file alias="m_file">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/sensors/m_file</file>
+  </qresource>
+</RCC>
+

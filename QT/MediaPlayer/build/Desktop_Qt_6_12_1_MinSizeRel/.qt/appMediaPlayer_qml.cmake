@@ -14,6 +14,12 @@ set(src_and_dest_list
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/build/Desktop_Qt_6_12_1_MinSizeRel/MediaPlayer/qml/NowPlaying.qml"
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/ProgressRow.qml"
     "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/build/Desktop_Qt_6_12_1_MinSizeRel/MediaPlayer/qml/ProgressRow.qml"
+    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/VolumeControl.qml"
+    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/build/Desktop_Qt_6_12_1_MinSizeRel/MediaPlayer/qml/VolumeControl.qml"
+    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/ControlBar.qml"
+    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/build/Desktop_Qt_6_12_1_MinSizeRel/MediaPlayer/qml/ControlBar.qml"
+    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/SourceButtons.qml"
+    "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/build/Desktop_Qt_6_12_1_MinSizeRel/MediaPlayer/qml/SourceButtons.qml"
 
 )
 set(timestamp_file "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/build/Desktop_Qt_6_12_1_MinSizeRel/.qt/appMediaPlayer_qml.txt")

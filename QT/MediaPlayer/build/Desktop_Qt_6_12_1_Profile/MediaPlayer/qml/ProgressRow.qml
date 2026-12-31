@@ -39,7 +39,7 @@ RowLayout {
         }
     }
     Text{
-        text:progressRow.player.formateTime(progressRow.shownPosition)
+        text:progressRow.player.formateTime(progressRow.player.duration)
         font.pixelSize:Theme.dp(15)
         color:Theme.textColor    }
 }

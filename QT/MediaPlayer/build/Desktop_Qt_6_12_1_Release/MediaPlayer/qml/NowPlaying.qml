@@ -6,12 +6,14 @@ RowLayout {
     required property AudioPlayer player
     spacing:Theme.dp(15)
     Image{
-        source:Theme.icon("media")
+        source:(nowPlaying.player.audioImg)!==""
+              ?nowPlaying.player.audioImg:Theme.icon("media")
         Layout.preferredWidth:Theme.iconSize
         Layout.preferredHeight:Theme.iconSize
         sourceSize.height:Theme.iconSize
         sourceSize.width:Theme.iconSize
     }
+    /**/
 
     ColumnLayout{
         Layout.maximumWidth:nowPlaying.Window.width*0.5
@@ -32,7 +34,7 @@ RowLayout {
         Text{
             Layout.fillWidth:true
             text:qsTr(nowPlaying.player.audioType)
-            font.bold:true
+            font.weight:Font.DemiBold
             font.pixelSize:Theme.dp(18)
             wrapMode:Text.Wrap
             color:Theme.textColor

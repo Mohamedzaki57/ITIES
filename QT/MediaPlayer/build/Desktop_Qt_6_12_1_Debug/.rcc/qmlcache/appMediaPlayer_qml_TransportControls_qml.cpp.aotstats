@@ -22,20 +22,20 @@
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "enabled",
                             "line": 12,
-                            "message": "Cannot load property canGoPrev from TransportControls::player with type AudioPlayer."
+                            "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
                             "line": 13,
-                            "message": "Type TransportControls::player with type AudioPlayer does not have a property previous for calling"
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,
@@ -78,12 +78,12 @@
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "enabled",
                             "line": 38,
-                            "message": "Cannot load property canGoNext from TransportControls::player with type AudioPlayer."
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,

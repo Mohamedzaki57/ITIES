@@ -12,7 +12,7 @@ RowLayout {
             audioSources.openFolder()
         }
     }
-            IconButton{
+    IconButton{
                 source:Theme.icon("radio")
                 onClicked:{
 

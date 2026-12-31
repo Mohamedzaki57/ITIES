@@ -1,0 +1,29 @@
+#include "tempreture.h"
+#include <QTextStream>
+#include <QQmlEngine>
+
+#include <QString>
+
+Tempreture::Tempreture(QObject *parent)
+    : QObject{parent}
+{}
+
+void Tempreture::setTempretureValue(QString mystring)
+{
+    QFile file("file.csv");
+    if (file.open( QIODevice::WriteOnly | QIODevice::Text))
+    {
+        QTextStream out(&file);
+        out << QTime::currentTime().toString();
+        out.flush();
+        file.clo
+    }
+    else{
+        return;
+    }
+
+
+    
+   
+
+}

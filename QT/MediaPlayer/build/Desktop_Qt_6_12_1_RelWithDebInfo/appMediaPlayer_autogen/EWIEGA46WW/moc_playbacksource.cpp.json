@@ -1,0 +1,91 @@
+{
+    "classes": [
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": "Use Player.local or player.radio or player.podcast"
+                }
+            ],
+            "className": "PlaybackSource",
+            "enums": [
+                {
+                    "isClass": true,
+                    "isFlag": false,
+                    "lineNumber": 21,
+                    "name": "Start",
+                    "values": [
+                        "Now",
+                        "Wait",
+                        "KeepUserChoise"
+                    ]
+                }
+            ],
+            "lineNumber": 11,
+            "object": true,
+            "qualifiedClassName": "PlaybackSource",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "url",
+                            "type": "QUrl"
+                        },
+                        {
+                            "name": "start",
+                            "type": "PlaybackSource::Start"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 43,
+                    "name": "loadRequested",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 44,
+                    "name": "stopRequested",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 45,
+                    "name": "errorOccurred",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 46,
+                    "name": "navigationChanged",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "playbacksource.h",
+    "outputRevision": 69
+}

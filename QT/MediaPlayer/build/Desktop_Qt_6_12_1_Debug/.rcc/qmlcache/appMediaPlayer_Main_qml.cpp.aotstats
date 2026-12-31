@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 0,
                             "column": 11,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 2000,
                             "functionName": "color",
                             "line": 16,
                             "message": ""
@@ -166,12 +166,12 @@
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onAccepted",
                             "line": 65,
-                            "message": "Cannot load property local from ."
+                            "message": ""
                         }
                     ],
                     "filePath": "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/Main.qml"

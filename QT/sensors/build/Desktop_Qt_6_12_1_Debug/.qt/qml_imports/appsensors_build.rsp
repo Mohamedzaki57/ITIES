@@ -1,0 +1,15 @@
+-rootPath
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/sensors
+-cmake-output
+-output-file
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/sensors/build/Desktop_Qt_6_12_1_Debug/.qt/qml_imports/appsensors_build.cmake
+-importPath
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/sensors/build/Desktop_Qt_6_12_1_Debug
+-importPath
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/sensors/build/Desktop_Qt_6_12_1_Debug/sensors
+-importPath
+/home/mohamedzaki/Qt/6.12.1/gcc_64/qml
+-qrcFiles
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/sensors/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_sensors.qrc
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/sensors/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appsensors_raw_qml_0.qrc
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/sensors/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appsensors_raw_res_0.qrc

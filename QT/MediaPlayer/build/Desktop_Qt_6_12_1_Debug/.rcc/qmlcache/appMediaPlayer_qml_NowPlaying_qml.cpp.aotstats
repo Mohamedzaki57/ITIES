@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 2,
                             "column": 13,
-                            "durationMicroseconds": 3000,
+                            "durationMicroseconds": 2000,
                             "functionName": "spacing",
                             "line": 7,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
@@ -134,11 +134,51 @@
                             "message": ""
                         },
                         {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "pixelSize",
+                            "line": 38,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 18,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 49,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "wrapMode",
+                            "line": 52,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 53,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 54,
+                            "message": ""
+                        },
+                        {
                             "codegenResult": 0,
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 37,
+                            "line": 50,
                             "message": ""
                         },
                         {
@@ -146,7 +186,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 38,
+                            "line": 51,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         }
                     ],

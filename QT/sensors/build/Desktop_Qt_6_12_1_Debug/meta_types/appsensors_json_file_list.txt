@@ -1,0 +1,2 @@
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/sensors/build/Desktop_Qt_6_12_1_Debug/appsensors_autogen/include/../EWIEGA46WW/moc_sensormanger.cpp.json
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/sensors/build/Desktop_Qt_6_12_1_Debug/appsensors_autogen/include/../EWIEGA46WW/moc_tempreture.cpp.json

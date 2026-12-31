@@ -1,0 +1,7 @@
+module sensors
+export 254.254
+typeinfo appsensors.qmltypes
+prefer :/qt/qml/sensors/
+Main 254.0 Main.qml
+depends QtQuick
+

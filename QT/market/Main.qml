@@ -18,6 +18,7 @@ ApplicationWindow {
         id : intro
         source:"qrc:/sounds/so1.mp3"
 
+
         audioOutput:AudioOutput
         {
                         volume :0.8

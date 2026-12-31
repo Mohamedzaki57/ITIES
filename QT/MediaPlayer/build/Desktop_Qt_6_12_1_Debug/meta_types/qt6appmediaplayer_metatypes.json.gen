@@ -9,34 +9,20 @@
                     }
                 ],
                 "className": "AudioPlayer",
-                "lineNumber": 14,
+                "lineNumber": 13,
                 "methods": [
                     {
                         "access": "public",
-                        "index": 9,
-                        "lineNumber": 61,
+                        "index": 7,
+                        "lineNumber": 53,
                         "name": "playPause",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
-                        "index": 10,
-                        "lineNumber": 62,
+                        "index": 8,
+                        "lineNumber": 54,
                         "name": "stop",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "index": 11,
-                        "lineNumber": 63,
-                        "name": "next",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "index": 12,
-                        "lineNumber": 64,
-                        "name": "previous",
                         "returnType": "void"
                     },
                     {
@@ -47,9 +33,9 @@
                                 "type": "qint64"
                             }
                         ],
-                        "index": 13,
+                        "index": 9,
                         "isConst": true,
-                        "lineNumber": 66,
+                        "lineNumber": 55,
                         "name": "formateTime",
                         "returnType": "QString"
                     }
@@ -61,7 +47,7 @@
                         "designable": true,
                         "final": true,
                         "index": 0,
-                        "lineNumber": 19,
+                        "lineNumber": 18,
                         "name": "playing",
                         "notify": "playingStateChanged",
                         "override": false,
@@ -78,7 +64,7 @@
                         "designable": true,
                         "final": true,
                         "index": 1,
-                        "lineNumber": 20,
+                        "lineNumber": 19,
                         "name": "position",
                         "notify": "positionChanged",
                         "override": false,
@@ -96,7 +82,7 @@
                         "designable": true,
                         "final": true,
                         "index": 2,
-                        "lineNumber": 21,
+                        "lineNumber": 20,
                         "name": "duration",
                         "notify": "durationChanged",
                         "override": false,
@@ -113,7 +99,7 @@
                         "designable": true,
                         "final": true,
                         "index": 3,
-                        "lineNumber": 23,
+                        "lineNumber": 22,
                         "name": "muted",
                         "notify": "muteStateChanged",
                         "override": false,
@@ -131,7 +117,7 @@
                         "designable": true,
                         "final": true,
                         "index": 4,
-                        "lineNumber": 24,
+                        "lineNumber": 23,
                         "name": "volume",
                         "notify": "volumeChanged",
                         "override": false,
@@ -149,7 +135,7 @@
                         "designable": true,
                         "final": true,
                         "index": 5,
-                        "lineNumber": 27,
+                        "lineNumber": 26,
                         "name": "audioTitle",
                         "notify": "metaDataChanged",
                         "override": false,
@@ -166,7 +152,7 @@
                         "designable": true,
                         "final": true,
                         "index": 6,
-                        "lineNumber": 28,
+                        "lineNumber": 27,
                         "name": "audioAuthor",
                         "notify": "metaDataChanged",
                         "override": false,
@@ -183,7 +169,7 @@
                         "designable": true,
                         "final": true,
                         "index": 7,
-                        "lineNumber": 29,
+                        "lineNumber": 28,
                         "name": "audioAlbum",
                         "notify": "metaDataChanged",
                         "override": false,
@@ -200,7 +186,7 @@
                         "designable": true,
                         "final": true,
                         "index": 8,
-                        "lineNumber": 30,
+                        "lineNumber": 29,
                         "name": "audioType",
                         "notify": "metaDataChanged",
                         "override": false,
@@ -217,7 +203,7 @@
                         "designable": true,
                         "final": true,
                         "index": 9,
-                        "lineNumber": 31,
+                        "lineNumber": 30,
                         "name": "audioImg",
                         "notify": "metaDataChanged",
                         "override": false,
@@ -234,7 +220,7 @@
                         "designable": true,
                         "final": true,
                         "index": 10,
-                        "lineNumber": 32,
+                        "lineNumber": 31,
                         "name": "errorString",
                         "notify": "errorOccurred",
                         "override": false,
@@ -245,56 +231,6 @@
                         "type": "QString",
                         "user": false,
                         "virtual": false
-                    },
-                    {
-                        "constant": true,
-                        "designable": true,
-                        "final": false,
-                        "index": 11,
-                        "lineNumber": 34,
-                        "name": "local",
-                        "override": false,
-                        "read": "getLocalPlaylist",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "LocalPlaylist*",
-                        "user": false,
-                        "virtual": false
-                    },
-                    {
-                        "constant": false,
-                        "designable": true,
-                        "final": false,
-                        "index": 12,
-                        "lineNumber": 35,
-                        "name": "canGoNext",
-                        "notify": "navigationChanged",
-                        "override": false,
-                        "read": "getCanGoNext",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "bool",
-                        "user": false,
-                        "virtual": false
-                    },
-                    {
-                        "constant": false,
-                        "designable": true,
-                        "final": false,
-                        "index": 13,
-                        "lineNumber": 36,
-                        "name": "canGoPrev",
-                        "notify": "navigationChanged",
-                        "override": false,
-                        "read": "getCanGoPrev",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "bool",
-                        "user": false,
-                        "virtual": false
                     }
                 ],
                 "qualifiedClassName": "AudioPlayer",
@@ -302,64 +238,50 @@
                     {
                         "access": "public",
                         "index": 0,
-                        "lineNumber": 70,
+                        "lineNumber": 59,
                         "name": "playingStateChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 1,
-                        "lineNumber": 71,
+                        "lineNumber": 60,
                         "name": "positionChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 2,
-                        "lineNumber": 72,
+                        "lineNumber": 61,
                         "name": "durationChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 3,
-                        "lineNumber": 73,
+                        "lineNumber": 62,
                         "name": "muteStateChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 4,
-                        "lineNumber": 74,
+                        "lineNumber": 63,
                         "name": "volumeChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 5,
-                        "lineNumber": 75,
+                        "lineNumber": 64,
                         "name": "metaDataChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 6,
-                        "lineNumber": 76,
+                        "lineNumber": 65,
                         "name": "errorOccurred",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "index": 7,
-                        "lineNumber": 77,
-                        "name": "sourceChanged",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "index": 8,
-                        "lineNumber": 78,
-                        "name": "navigationChanged",
                         "returnType": "void"
                     }
                 ],
@@ -372,196 +294,6 @@
             }
         ],
         "inputFile": "audioplayer.h",
-        "outputRevision": 69
-    },
-    {
-        "classes": [
-            {
-                "classInfos": [
-                    {
-                        "name": "QML.Element",
-                        "value": "auto"
-                    },
-                    {
-                        "name": "QML.Creatable",
-                        "value": "false"
-                    },
-                    {
-                        "name": "QML.UncreatableReason",
-                        "value": "Use player.local"
-                    }
-                ],
-                "className": "LocalPlaylist",
-                "lineNumber": 7,
-                "methods": [
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "folder_url",
-                                "type": "QString"
-                            }
-                        ],
-                        "index": 2,
-                        "lineNumber": 22,
-                        "name": "loadFolder",
-                        "returnType": "void"
-                    }
-                ],
-                "object": true,
-                "properties": [
-                    {
-                        "constant": false,
-                        "designable": true,
-                        "final": true,
-                        "index": 0,
-                        "lineNumber": 13,
-                        "name": "files",
-                        "notify": "filesChanged",
-                        "override": false,
-                        "read": "getFiles",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "QStringList",
-                        "user": false,
-                        "virtual": false
-                    },
-                    {
-                        "constant": false,
-                        "designable": true,
-                        "final": true,
-                        "index": 1,
-                        "lineNumber": 14,
-                        "name": "index",
-                        "notify": "indexChanged",
-                        "override": false,
-                        "read": "getIndex",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "int",
-                        "user": false,
-                        "virtual": false
-                    }
-                ],
-                "qualifiedClassName": "LocalPlaylist",
-                "signals": [
-                    {
-                        "access": "public",
-                        "index": 0,
-                        "lineNumber": 34,
-                        "name": "filesChanged",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "index": 1,
-                        "lineNumber": 35,
-                        "name": "indexChanged",
-                        "returnType": "void"
-                    }
-                ],
-                "superClasses": [
-                    {
-                        "access": "public",
-                        "name": "PlaybackSource"
-                    }
-                ]
-            }
-        ],
-        "inputFile": "localplaylist.h",
-        "outputRevision": 69
-    },
-    {
-        "classes": [
-            {
-                "classInfos": [
-                    {
-                        "name": "QML.Element",
-                        "value": "auto"
-                    },
-                    {
-                        "name": "QML.Creatable",
-                        "value": "false"
-                    },
-                    {
-                        "name": "QML.UncreatableReason",
-                        "value": "Use Player.local or player.radio or player.podcast"
-                    }
-                ],
-                "className": "PlaybackSource",
-                "enums": [
-                    {
-                        "isClass": true,
-                        "isFlag": false,
-                        "lineNumber": 21,
-                        "name": "Start",
-                        "values": [
-                            "Now",
-                            "Wait",
-                            "KeepUserChoise"
-                        ]
-                    }
-                ],
-                "lineNumber": 11,
-                "object": true,
-                "qualifiedClassName": "PlaybackSource",
-                "signals": [
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "url",
-                                "type": "QUrl"
-                            },
-                            {
-                                "name": "start",
-                                "type": "PlaybackSource::Start"
-                            }
-                        ],
-                        "index": 0,
-                        "lineNumber": 43,
-                        "name": "loadRequested",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "index": 1,
-                        "lineNumber": 44,
-                        "name": "stopRequested",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "message",
-                                "type": "QString"
-                            }
-                        ],
-                        "index": 2,
-                        "lineNumber": 45,
-                        "name": "errorOccurred",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "index": 3,
-                        "lineNumber": 46,
-                        "name": "navigationChanged",
-                        "returnType": "void"
-                    }
-                ],
-                "superClasses": [
-                    {
-                        "access": "public",
-                        "name": "QObject"
-                    }
-                ]
-            }
-        ],
-        "inputFile": "playbacksource.h",
         "outputRevision": 69
     }
 ]

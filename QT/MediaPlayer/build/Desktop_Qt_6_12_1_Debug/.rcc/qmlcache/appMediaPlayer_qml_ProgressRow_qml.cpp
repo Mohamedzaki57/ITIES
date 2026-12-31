@@ -25,7 +25,7 @@ QQmlPrivate::AOTLookupValidation::LookupSignatures expectedLookupSignatures()
     using namespace QQmlPrivate::AOTLookupValidation;
     return {
         { Lookup{ Type{ u""_s, u"AudioPlayer"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"duration"_s, u""_s }, PropertySignature{ Type{ u""_s, u"qlonglong"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 2 } },
-        { Lookup{ Type{ u""_s, u"AudioPlayer"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"formateTime"_s, u""_s }, MethodSignature{ { u"ms"_s, }, { Type{ u""_s, u"QString"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, Type{ u""_s, u"qlonglong"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, }, 13, IsSignal::No } },
+        { Lookup{ Type{ u""_s, u"AudioPlayer"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"formateTime"_s, u""_s }, MethodSignature{ { u"ms"_s, }, { Type{ u""_s, u"QString"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, Type{ u""_s, u"qlonglong"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, }, 9, IsSignal::No } },
         { Lookup{ Type{ u""_s, u"AudioPlayer"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"position"_s, u""_s }, PropertySignature{ Type{ u""_s, u"qlonglong"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 1 } },
         { Lookup{ Type{ u""_s, u"QQuickSlider"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"pressed"_s, u""_s }, PropertySignature{ Type{ u""_s, u"bool"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 7 } },
         { Lookup{ Type{ u""_s, u"QQuickSlider"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"value"_s, u""_s }, PropertySignature{ Type{ u""_s, u"double"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 2 } },

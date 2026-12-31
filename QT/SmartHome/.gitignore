@@ -1,0 +1,59 @@
+# =========================
+# Build directories
+# =========================
+build/
+build-*/
+cmake-build-*/
+out/
+Debug/
+Release/
+
+# =========================
+# CMake generated files
+# =========================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+
+# =========================
+# Qt Creator user settings
+# =========================
+*.user
+*.user.*
+*.autosave
+.qtc_clangd/
+.qtcreator/
+
+# =========================
+# Compiled files
+# =========================
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.app
+*.dSYM/
+
+# =========================
+# Ninja generated files
+# =========================
+.ninja_deps
+.ninja_log
+
+# =========================
+# IDE and OS files
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log

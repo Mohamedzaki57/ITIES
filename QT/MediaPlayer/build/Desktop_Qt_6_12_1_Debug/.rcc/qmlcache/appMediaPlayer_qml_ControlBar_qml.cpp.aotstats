@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 2,
                             "column": 42,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 2000,
                             "functionName": "tranportShift",
                             "line": 7,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
@@ -30,12 +30,12 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 0,
+                            "codegenResult": 2,
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "onOpenFolder",
                             "line": 17,
-                            "message": ""
+                            "message": "Type const QMetaObject does not have a property openFolder for calling"
                         },
                         {
                             "codegenResult": 0,

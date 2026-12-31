@@ -15,7 +15,7 @@ Item {
         anchors.left:parent.left
         anchors.verticalCenter:parent.verticalCenter
         onOpenFolder:{
-            controlBar.openFolder()
+            ControlBar.openFolder()
 
         }
     }

@@ -25,21 +25,8 @@ RowLayout {
             font.pixelSize:Theme.dp(20)
             wrapMode:Text.Wrap
             color:Theme.textColor
-            visible:text!==""
-            // visible: (!text) === ""
+            visible:!text===""
 
-        }
-
-
-        Text{
-            Layout.fillWidth:true
-            text:qsTr(nowPlaying.player.audioAuthor)
-            font.bold:true
-            font.pixelSize:Theme.dp(20)
-            wrapMode:Text.Wrap
-            color:Theme.textColor
-            visible:text!==""
-            // visible: (!text) === ""
 
         }
 
@@ -51,7 +38,7 @@ RowLayout {
             font.pixelSize:Theme.dp(18)
             wrapMode:Text.Wrap
             color:Theme.textColor
-            visible:text!==""
+            visible:!text===""
 
 
         }

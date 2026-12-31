@@ -1,7 +1,5 @@
 /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/EWIEGA46WW/moc_audioplayer.cpp: /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/audioplayer.h \
   /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/moc_predefs.h \
-  /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/localplaylist.h \
-  /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/playbacksource.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QLoggingCategory \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QObject \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q17memory.h \

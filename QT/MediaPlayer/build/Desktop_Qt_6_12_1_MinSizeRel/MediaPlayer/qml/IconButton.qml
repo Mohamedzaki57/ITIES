@@ -4,7 +4,7 @@ Image {
 
     id:iconButton
     signal clicked
-    property real size:Theme.buttonSize
+    property real size:Theme.iconSize
     Layout.preferredWidth:size
     Layout.preferredHeight:size
 

@@ -8,8 +8,5 @@ IconButton 1.0 qml/IconButton.qml
 TransportControls 1.0 qml/TransportControls.qml
 NowPlaying 1.0 qml/NowPlaying.qml
 ProgressRow 1.0 qml/ProgressRow.qml
-VolumeControl 1.0 qml/VolumeControl.qml
-ControlBar 1.0 qml/ControlBar.qml
-SourceButtons 1.0 qml/SourceButtons.qml
 depends QtQuick
 

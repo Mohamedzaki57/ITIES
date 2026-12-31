@@ -47,6 +47,7 @@ qt_add_qml_module(
   BottomBar.qml
   CenRec.qml
   Globals.qml
+  Pages/Roomspage.qml
   RESOURCES
   ${ICON_FILE}
   ${IMAGE_FILE})

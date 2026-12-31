@@ -25,12 +25,12 @@
             }
           },
           {
-            "id": "b35172104c8d88ab",
+            "id": "16301d9b14e9d2c5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Vedetta/Vedetta.md",
+                "file": "Vedetta/CMake.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,11 +38,130 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Vedetta"
+              "title": "CMake"
+            }
+          },
+          {
+            "id": "5ada60c0ffd64249",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Qt/Qt-Backend.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Qt-Backend"
+            }
+          },
+          {
+            "id": "b6b0cebe6a4a4f72",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Qt/Smart Home Iot.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Smart Home Iot"
+            }
+          },
+          {
+            "id": "2dfee3250d6d53c6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linux/session 4.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "session 4"
+            }
+          },
+          {
+            "id": "edab77a55a514aac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linux/Session 1.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Session 1"
+            }
+          },
+          {
+            "id": "7cc099c0df8f6c3c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linux/session 2.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "session 2"
+            }
+          },
+          {
+            "id": "bfdb100010a52cbc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "STM/Can.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Can"
+            }
+          },
+          {
+            "id": "0464c38c391b73c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "STM/Session15.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Session15"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -209,11 +328,31 @@
       "bases:Create new base": false
     }
   },
-  "active": "b35172104c8d88ab",
+  "active": "0464c38c391b73c7",
   "lastOpenFiles": [
-    "Files/Screenshot.md",
-    "Vedetta/Vedetta.md",
+    "STM/Session 14 Software frames and layered architecture.md",
+    "STM/Session15.md",
+    "file:/home/mohamedzaki/Downloads/Session 14 Software frames and layered architecture/Session 14 Software frames and layered architecture.md",
+    "Files/images/chart-cfe772c76e9f5747.png",
+    "Files/images/chart-8bc673d10048667b.png",
+    "Files/images/chart-4213efdcd3c6237d.png",
+    "Files/images/chart-299fa1953d9165de.png",
+    "Files/images/chart-2945a5641d5725dd.png",
+    "Files/images",
+    "STM/Can.md",
+    "Session 14 Software frames and layered architecture.zip",
+    "Linux/session 2.md",
+    "STM",
+    "Qt/Smart Home Iot.md",
+    "Linux/Session 1.md",
+    "Qt/Media Player.md",
     "Linux/session 4.md",
+    "Qt/Qt-Backend.md",
+    "Vedetta/CMake.md",
+    "Qt",
+    "Files/Screenshot.md",
+    "Files/Screenshot From 2026-12-31 13-45-07.png",
+    "Vedetta/Vedetta.md",
     "Files",
     "Linux",
     "cpp/Classes & inheritance.md",

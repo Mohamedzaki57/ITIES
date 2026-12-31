@@ -47,6 +47,8 @@ AudioPlayer::AudioPlayer(QObject *parent): QObject{parent}
         m_audioAuthor=metaData.stringValue(QMediaMetaData::Author);
         m_audioAlbum=metaData.stringValue(QMediaMetaData::AlbumTitle);
         m_audioType=metaData.stringValue(QMediaMetaData::Genre);
+        m_audioImg = metaData.value(QMediaMetaData::ThumbnailImage ).value<QImage>();
+
         QByteArray pixelBytes;
         QBuffer buffer(&pixelBytes);
         m_audioImg.save(&buffer,"PNG");

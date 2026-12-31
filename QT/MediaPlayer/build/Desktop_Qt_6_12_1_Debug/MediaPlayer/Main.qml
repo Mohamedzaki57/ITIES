@@ -32,7 +32,7 @@ ApplicationWindow {
             text:qsTr("Media Player")
             font.bold:true
             font.pixelSize:Theme.dp(30)
-            color:Theme.textColor
+            color:Theme.textColor2
             Layout.alignment:Qt.AlignHCenter
             Layout.topMargin:Theme.dp(5)
         }
@@ -53,7 +53,7 @@ ApplicationWindow {
             Layout.fillWidth:true
             Layout.preferredHeight:Theme.buttonSize
             Layout.leftMargin:Theme.dp(20)
-            Layout.rightMargin:Theme.dp(20)
+            Layout.rightMargin:Theme.dp(10)
             onOpenFolder:{
                 folderDialog.open()
             }

@@ -13,6 +13,8 @@
 /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appSmartHome_raw_qml_0.qrc
 --resource
 /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appSmartHome_raw_res_0.qrc
+--resource
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appSmartHome_raw_qml_0_extra_qmldirs.qrc
 /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/Main.qml
 /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/LeftBar.qml
 /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/SmartMain.qml
@@ -20,5 +22,6 @@
 /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/BottomBar.qml
 /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/CenRec.qml
 /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/Globals.qml
+/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/Pages/Roomspage.qml
 --json
 /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/build/Desktop_Qt_6_12_1_Debug/appSmartHome_qmllint.json

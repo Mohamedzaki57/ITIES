@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 2,
                             "column": 13,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 4000,
                             "functionName": "spacing",
                             "line": 8,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
@@ -31,7 +31,7 @@
                         },
                         {
                             "codegenResult": 2,
-                            "column": 24,
+                            "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "source",
                             "line": 16,
@@ -39,7 +39,7 @@
                         },
                         {
                             "codegenResult": 0,
-                            "column": 27,
+                            "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
                             "line": 17,
@@ -47,7 +47,7 @@
                         },
                         {
                             "codegenResult": 2,
-                            "column": 28,
+                            "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "source",
                             "line": 23,
@@ -55,7 +55,7 @@
                         },
                         {
                             "codegenResult": 0,
-                            "column": 35,
+                            "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
                             "line": 24,

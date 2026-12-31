@@ -5,10 +5,12 @@ import QtQuick.Layouts
      id:transport
 
      required property AudioPlayer player
-     spacing:Theme.dp(15)
+     spacing:Theme.dp(10)
 
      IconButton{
-          source:Theme.icon("skip")
+          rotation:180
+
+          source:Theme.icon("next")
           enabled:transport.player.canGoPrev
           onClicked:{
                transport.player.previous();
@@ -34,11 +36,16 @@ import QtQuick.Layouts
      }
 
      IconButton{
-          source:Theme.icon("skip")
+          source:Theme.icon("next")
           enabled:transport.player.canGoNext
           onClicked:{
-               transport.player.Next();
+               transport.player.next();
           }
+     }
+
+     Item{
+          Layout.preferredWidth:Theme.dp(60)
+          Layout.preferredHeight:Theme.dp(30)
      }
 
 }

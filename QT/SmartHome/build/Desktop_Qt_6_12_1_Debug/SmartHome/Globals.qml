@@ -3,6 +3,15 @@ pragma Singleton
 import QtQuick
 
 QtObject {
+
+
+    property real scaleFactor : 1
+
+
+    function dp(value){
+        return Math.round(value*scaleFactor)
+    }
+
     // Gold example, replace these six values to change the whole app
     readonly property color background: "#111827"
     readonly property color surface: "#1F2937"

@@ -5,18 +5,17 @@
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false RELATIVE "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer" "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/*.svg")
 set(OLD_GLOB
   "iconsMedia/folder.svg"
+  "iconsMedia/low.svg"
   "iconsMedia/media.svg"
-  "iconsMedia/micO.svg"
-  "iconsMedia/micoff.svg"
+  "iconsMedia/mute.svg"
   "iconsMedia/next.svg"
+  "iconsMedia/pause.svg"
   "iconsMedia/play.svg"
+  "iconsMedia/podcast.svg"
   "iconsMedia/radio.svg"
-  "iconsMedia/skip.svg"
   "iconsMedia/stop.svg"
-  "iconsMedia/volume_down.svg"
-  "iconsMedia/volume_mute.svg"
-  "iconsMedia/volume_off.svg"
-  "iconsMedia/volume_up.svg"
+  "iconsMedia/time.svg"
+  "iconsMedia/volumeup.svg"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")

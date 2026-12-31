@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 2,
                             "column": 14,
-                            "durationMicroseconds": 4000,
+                            "durationMicroseconds": 3000,
                             "functionName": "spacing",
                             "line": 8,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
@@ -18,31 +18,31 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 11,
+                            "line": 13,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "enabled",
-                            "line": 12,
-                            "message": "Cannot load property canGoPrev from TransportControls::player with type AudioPlayer."
+                            "line": 14,
+                            "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 13,
-                            "message": "Type TransportControls::player with type AudioPlayer does not have a property previous for calling"
+                            "line": 15,
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 19,
+                            "line": 21,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -50,7 +50,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 20,
+                            "line": 22,
                             "message": ""
                         },
                         {
@@ -58,7 +58,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 28,
+                            "line": 30,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -66,7 +66,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 29,
+                            "line": 31,
                             "message": ""
                         },
                         {
@@ -74,24 +74,40 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 37,
+                            "line": 39,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "enabled",
-                            "line": 38,
-                            "message": "Cannot load property canGoNext from TransportControls::player with type AudioPlayer."
+                            "line": 40,
+                            "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 39,
-                            "message": "Type TransportControls::player with type AudioPlayer does not have a property Next for calling"
+                            "line": 41,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "preferredWidth",
+                            "line": 47,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "preferredHeight",
+                            "line": 48,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         }
                     ],
                     "filePath": "/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/qml/TransportControls.qml"

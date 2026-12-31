@@ -35,20 +35,22 @@ qt_add_qml_module(
   QML_FILES
   Main.qml
   qml/Theme.qml
-    qml/IconButton.qml
-    qml/TransportControls.qml
-    qml/NowPlaying.qml
-    qml/ProgressRow.qml
-    qml/VolumeControl.qml
-    qml/ControlBar.qml
-    qml/SourceButtons.qml
+  qml/IconButton.qml
+  qml/TransportControls.qml
+  qml/NowPlaying.qml
+  qml/ProgressRow.qml
+  qml/VolumeControl.qml
+  qml/ControlBar.qml
+  qml/SourceButtons.qml
   RESOURCES
   ${ICON_FILES}
   SOURCES
   audioplayer.h
   audioplayer.cpp
-    playbacksource.h playbacksource.cpp
-    localplaylist.h localplaylist.cpp)
+  playbacksource.h
+  playbacksource.cpp
+  localplaylist.h
+  localplaylist.cpp)
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1. If
 # you are developing for iOS or macOS you should consider setting an explicit,

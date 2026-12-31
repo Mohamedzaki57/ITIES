@@ -5,8 +5,10 @@
  mdp:/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/moc_predefs.h
  mdp:/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/localplaylist.h
  mdp:/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/playbacksource.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QBuffer
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QLoggingCategory
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QObject
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QTimer
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q17memory.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q20bit.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q20functional.h
@@ -16,6 +18,7 @@
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q20utility.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q23type_traits.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q23utility.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qabstracteventdispatcher.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qalgorithms.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qalloc.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qanystringview.h
@@ -26,8 +29,10 @@
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qatomic.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qatomic_cxx11.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbasicatomic.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbasictimer.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbindingstorage.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbitarray.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbuffer.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbytearray.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbytearrayalgorithms.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbytearraylist.h
@@ -48,7 +53,9 @@
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdarwinhelpers.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdatastream.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdatetime.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdeadlinetimer.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdebug.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qeventloop.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qexceptionhandling.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qflags.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qfloat16.h
@@ -60,6 +67,7 @@
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qglobalstatic.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qhash.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qhashfunctions.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qiodevice.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qiodevicebase.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qiterable.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qiterable_impl.h
@@ -127,6 +135,7 @@
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtenvironmentvariables.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtextstream.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtformat_impl.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtimer.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtimezone.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtmetamacros.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtnoop.h
@@ -484,6 +493,7 @@
  mdp:/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/playbacksource.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QLoggingCategory
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QObject
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QTimer
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q17memory.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q20bit.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q20functional.h
@@ -493,6 +503,7 @@
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q20utility.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q23type_traits.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q23utility.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qabstracteventdispatcher.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qalgorithms.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qalloc.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qanystringview.h
@@ -503,6 +514,7 @@
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qatomic.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qatomic_cxx11.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbasicatomic.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbasictimer.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbindingstorage.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbitarray.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbytearray.h
@@ -524,7 +536,9 @@
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdarwinhelpers.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdatastream.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdatetime.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdeadlinetimer.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdebug.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qeventloop.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qexceptionhandling.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qflags.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qfloat16.h
@@ -598,6 +612,7 @@
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtenvironmentvariables.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtextstream.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtformat_impl.h
+ mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtimer.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtimezone.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtmetamacros.h
  mdp:/home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtnoop.h

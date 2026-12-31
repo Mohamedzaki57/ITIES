@@ -1,7 +1,11 @@
 /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/EWIEGA46WW/moc_audioplayer.cpp: /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/audioplayer.h \
   /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/moc_predefs.h \
+  /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/localplaylist.h \
+  /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/playbacksource.h \
+  /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QBuffer \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QLoggingCategory \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QObject \
+  /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/QTimer \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q17memory.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q20bit.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q20functional.h \
@@ -11,6 +15,7 @@
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q20utility.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q23type_traits.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/q23utility.h \
+  /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qabstracteventdispatcher.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qalgorithms.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qalloc.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qanystringview.h \
@@ -21,8 +26,10 @@
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qatomic.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qatomic_cxx11.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbasicatomic.h \
+  /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbasictimer.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbindingstorage.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbitarray.h \
+  /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbuffer.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbytearray.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbytearrayalgorithms.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qbytearraylist.h \
@@ -43,7 +50,9 @@
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdarwinhelpers.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdatastream.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdatetime.h \
+  /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdeadlinetimer.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qdebug.h \
+  /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qeventloop.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qexceptionhandling.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qflags.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qfloat16.h \
@@ -55,6 +64,7 @@
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qglobalstatic.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qhash.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qhashfunctions.h \
+  /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qiodevice.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qiodevicebase.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qiterable.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qiterable_impl.h \
@@ -122,6 +132,7 @@
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtenvironmentvariables.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtextstream.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtformat_impl.h \
+  /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtimer.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtimezone.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtmetamacros.h \
   /home/mohamedzaki/Qt/6.12.1/gcc_64/include/QtCore/qtnoop.h \

@@ -9,5 +9,6 @@ TopBar 254.0 TopBar.qml
 BottomBar 254.0 BottomBar.qml
 CenRec 254.0 CenRec.qml
 singleton Globals 254.0 Globals.qml
+Roomspage 254.0 Pages/Roomspage.qml
 depends QtQuick
 

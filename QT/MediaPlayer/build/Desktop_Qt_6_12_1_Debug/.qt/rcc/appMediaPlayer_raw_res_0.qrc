@@ -1,18 +1,17 @@
 <RCC>
   <qresource prefix="/qt/qml/MediaPlayer/">
     <file alias="iconsMedia/folder.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/folder.svg</file>
+    <file alias="iconsMedia/low.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/low.svg</file>
     <file alias="iconsMedia/media.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/media.svg</file>
-    <file alias="iconsMedia/micO.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/micO.svg</file>
-    <file alias="iconsMedia/micoff.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/micoff.svg</file>
+    <file alias="iconsMedia/mute.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/mute.svg</file>
     <file alias="iconsMedia/next.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/next.svg</file>
+    <file alias="iconsMedia/pause.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/pause.svg</file>
     <file alias="iconsMedia/play.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/play.svg</file>
+    <file alias="iconsMedia/podcast.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/podcast.svg</file>
     <file alias="iconsMedia/radio.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/radio.svg</file>
-    <file alias="iconsMedia/skip.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/skip.svg</file>
     <file alias="iconsMedia/stop.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/stop.svg</file>
-    <file alias="iconsMedia/volume_down.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/volume_down.svg</file>
-    <file alias="iconsMedia/volume_mute.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/volume_mute.svg</file>
-    <file alias="iconsMedia/volume_off.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/volume_off.svg</file>
-    <file alias="iconsMedia/volume_up.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/volume_up.svg</file>
+    <file alias="iconsMedia/time.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/time.svg</file>
+    <file alias="iconsMedia/volumeup.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/MediaPlayer/iconsMedia/volumeup.svg</file>
   </qresource>
 </RCC>
 

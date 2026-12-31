@@ -30,7 +30,6 @@ Item{
 
         LeftBar{
             id:leftbar
-            anchors.left:mainrow.left
             anchors.verticalCenter:mainrow.verticalCenter
 
 
@@ -41,7 +40,6 @@ Item{
         Column{
             id:centcolm
             anchors.top:mainrow.top
-            anchors.left:leftbar.right
             anchors.margins:theHome.gap/40
             //anchors.margins:theHome.gap/2
             spacing:theHome.gap/45

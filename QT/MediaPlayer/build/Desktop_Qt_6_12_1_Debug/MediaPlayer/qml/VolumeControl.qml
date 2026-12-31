@@ -2,20 +2,22 @@ import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls.Material
 //muting +volume slider +volume level
+
+
 RowLayout {
     id:volumeControl
     required property AudioPlayer player
-    spacing:Theme.dp()
+    spacing:Theme.dp(1)
     IconButton{
         size:Theme.muteIconSize
         source:Theme.icon(
                    (volumeControl.player.muted )
-                   ?"volume_mute"
+                   ?"mute"
                    :(volumeControl.player.volume===0)
-                   ?"volume_off"
+                   ?"low"
                    :(volumeControl.player.volume>=50)
-                   ?"volume_up"
-                   :"volume_down")
+                   ?"volumeup"
+                   :"low")
         onClicked:{
             volumeControl.player.muted=!volumeControl.player.muted
         }

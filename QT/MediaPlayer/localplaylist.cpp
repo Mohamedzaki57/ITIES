@@ -45,7 +45,8 @@ void LocalPlaylist::loadFolder(const QString &folder_url)
     {
         m_files<<file.absoluteFilePath();
     }
-
+    // m_brokenInRow=0;
+    // m_skipTimer->stop();
     emit errorOccurred(QString());
     emit filesChanged();
     emit navigationChanged();

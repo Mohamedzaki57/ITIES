@@ -98,15 +98,15 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 66,
+                            "line": 65,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 25,
+                            "column": 20,
                             "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 69,
+                            "functionName": "size",
+                            "line": 67,
                             "message": ""
                         },
                         {
@@ -114,15 +114,55 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 80,
+                            "line": 78,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 27,
+                            "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
+                            "line": 84,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 20,
+                            "durationMicroseconds": 0,
+                            "functionName": "size",
+                            "line": 86,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "radius",
+                            "line": 93,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 20,
+                            "durationMicroseconds": 0,
+                            "functionName": "size",
                             "line": 95,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "radius",
+                            "line": 101,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 20,
+                            "durationMicroseconds": 0,
+                            "functionName": "size",
+                            "line": 103,
                             "message": ""
                         },
                         {
@@ -130,7 +170,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "value",
-                            "line": 115,
+                            "line": 121,
                             "message": "Could not find property \"value\"."
                         },
                         {
@@ -138,7 +178,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onMoved",
-                            "line": 116,
+                            "line": 122,
                             "message": "Could not find signal \"moved\"."
                         },
                         {
@@ -146,7 +186,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 119,
+                            "line": 125,
                             "message": "Cannot load property brightness from (component in /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/CenRec.qml)::parent with type QQuickItem."
                         },
                         {
@@ -154,7 +194,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 130,
+                            "line": 136,
                             "message": ""
                         },
                         {
@@ -162,375 +202,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 131,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 21,
-                            "durationMicroseconds": 0,
-                            "functionName": "spacing",
-                            "line": 147,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 27,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 145,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 30,
-                            "durationMicroseconds": 0,
-                            "functionName": "margins",
-                            "line": 146,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 34,
-                            "durationMicroseconds": 0,
-                            "functionName": "alignment",
-                            "line": 150,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 33,
-                            "durationMicroseconds": 0,
-                            "functionName": "pixelSize",
-                            "line": 153,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 30,
-                            "durationMicroseconds": 0,
-                            "functionName": "weight",
-                            "line": 154,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "model",
-                            "line": 159,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 34,
-                            "durationMicroseconds": 0,
-                            "functionName": "lightOn",
-                            "line": 172,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "onToggled",
-                            "line": 173,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "onToggled",
-                            "line": 173,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 39,
-                            "durationMicroseconds": 0,
-                            "functionName": "onLevelMoved",
-                            "line": 174,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 39,
-                            "durationMicroseconds": 0,
-                            "functionName": "onLevelMoved",
-                            "line": 174,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 17,
-                            "durationMicroseconds": 0,
-                            "functionName": "radius",
-                            "line": 194,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 197,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 22,
-                            "durationMicroseconds": 0,
-                            "functionName": "spacing",
-                            "line": 203,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 27,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 201,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 30,
-                            "durationMicroseconds": 0,
-                            "functionName": "margins",
-                            "line": 202,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 27,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 212,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 213,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 44,
-                            "durationMicroseconds": 0,
-                            "functionName": "preferredWidth",
-                            "line": 211,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
-                            "durationMicroseconds": 0,
-                            "functionName": "pixelSize",
-                            "line": 214,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 34,
-                            "durationMicroseconds": 0,
-                            "functionName": "weight",
-                            "line": 215,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 30,
-                            "durationMicroseconds": 0,
-                            "functionName": "checked",
-                            "line": 221,
-                            "message": "Could not find property \"checked\"."
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 32,
-                            "durationMicroseconds": 0,
-                            "functionName": "onToggled",
-                            "line": 222,
-                            "message": "Could not find signal \"toggled\"."
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 44,
-                            "durationMicroseconds": 0,
-                            "functionName": "preferredWidth",
-                            "line": 223,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 32,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 226,
-                            "message": "Cannot access value for name sw"
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 33,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 227,
-                            "message": "Cannot access value for name sw"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 32,
-                            "durationMicroseconds": 0,
-                            "functionName": "radius",
-                            "line": 228,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 32,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 229,
-                            "message": "Cannot access value for name sw"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 234,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 235,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
-                            "durationMicroseconds": 0,
-                            "functionName": "radius",
-                            "line": 236,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 52,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 233,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 26,
-                            "durationMicroseconds": 0,
-                            "functionName": "spacing",
-                            "line": 249,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 26,
-                            "durationMicroseconds": 0,
-                            "functionName": "size",
-                            "line": 254,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 30,
-                            "durationMicroseconds": 0,
-                            "functionName": "enabled",
-                            "line": 255,
-                            "message": "Could not find property \"enabled\"."
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 30,
-                            "durationMicroseconds": 0,
-                            "functionName": "opacity",
-                            "line": 256,
-                            "message": "Could not find property \"opacity\"."
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 32,
-                            "durationMicroseconds": 0,
-                            "functionName": "fillColor",
-                            "line": 257,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "value",
-                            "line": 260,
-                            "message": "Could not find property \"value\"."
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 30,
-                            "durationMicroseconds": 0,
-                            "functionName": "onMoved",
-                            "line": 261,
-                            "message": "Could not find signal \"moved\"."
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 43,
-                            "durationMicroseconds": 0,
-                            "functionName": "preferredWidth",
-                            "line": 252,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 42,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalAlignment",
-                            "line": 267,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 27,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 268,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 269,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 44,
-                            "durationMicroseconds": 0,
-                            "functionName": "preferredWidth",
-                            "line": 265,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 38,
-                            "durationMicroseconds": 0,
-                            "functionName": "pixelSize",
-                            "line": 270,
+                            "line": 137,
                             "message": ""
                         },
                         {
@@ -538,7 +210,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 287,
+                            "line": 163,
                             "message": "Could not find property \"implicitWidth\"."
                         },
                         {
@@ -546,7 +218,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 288,
+                            "line": 164,
                             "message": "Could not find property \"implicitHeight\"."
                         },
                         {
@@ -554,7 +226,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "snapMode",
-                            "line": 293,
+                            "line": 169,
                             "message": "Could not find property \"snapMode\"."
                         },
                         {
@@ -562,7 +234,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 297,
+                            "line": 173,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -570,7 +242,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 298,
+                            "line": 174,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -578,7 +250,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 299,
+                            "line": 175,
                             "message": ""
                         },
                         {
@@ -586,7 +258,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 300,
+                            "line": 176,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -594,7 +266,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 304,
+                            "line": 180,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -602,7 +274,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 305,
+                            "line": 181,
                             "message": ""
                         },
                         {
@@ -610,7 +282,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 306,
+                            "line": 182,
                             "message": "Cannot load property radius from (component in /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/CenRec.qml)::parent with type QQuickItem."
                         },
                         {
@@ -618,7 +290,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 307,
+                            "line": 183,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -626,7 +298,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "x",
-                            "line": 312,
+                            "line": 188,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -634,7 +306,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "y",
-                            "line": 313,
+                            "line": 189,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -642,7 +314,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 314,
+                            "line": 190,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -650,7 +322,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 315,
+                            "line": 191,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -658,7 +330,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 316,
+                            "line": 192,
                             "message": ""
                         },
                         {
@@ -666,7 +338,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 317,
+                            "line": 193,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -674,7 +346,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "scale",
-                            "line": 320,
+                            "line": 196,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -682,7 +354,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 318,
+                            "line": 194,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -690,7 +362,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 319,
+                            "line": 195,
                             "message": "Cannot access value for name control"
                         },
                         {
@@ -698,7 +370,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 331,
+                            "line": 207,
                             "message": ""
                         },
                         {
@@ -706,7 +378,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 332,
+                            "line": 208,
                             "message": ""
                         },
                         {
@@ -714,7 +386,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "orientation",
-                            "line": 334,
+                            "line": 210,
                             "message": ""
                         },
                         {
@@ -722,7 +394,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 335,
+                            "line": 211,
                             "message": ""
                         },
                         {
@@ -730,7 +402,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "boundsBehavior",
-                            "line": 337,
+                            "line": 213,
                             "message": ""
                         },
                         {
@@ -738,7 +410,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "footerPositioning",
-                            "line": 338,
+                            "line": 214,
                             "message": ""
                         },
                         {
@@ -746,7 +418,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "snapMode",
-                            "line": 340,
+                            "line": 216,
                             "message": ""
                         },
                         {
@@ -754,7 +426,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "highlightRangeMode",
-                            "line": 341,
+                            "line": 217,
                             "message": ""
                         },
                         {
@@ -762,7 +434,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "cardWidth",
-                            "line": 344,
+                            "line": 220,
                             "message": ""
                         },
                         {
@@ -770,7 +442,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "step",
-                            "line": 345,
+                            "line": 221,
                             "message": ""
                         },
                         {
@@ -778,7 +450,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "pages",
-                            "line": 347,
+                            "line": 223,
                             "message": ""
                         },
                         {
@@ -786,7 +458,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "page",
-                            "line": 349,
+                            "line": 225,
                             "message": ""
                         },
                         {
@@ -794,7 +466,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "onMovementEnded",
-                            "line": 351,
+                            "line": 227,
                             "message": "Cannot access value for name cenrec"
                         },
                         {
@@ -802,7 +474,7 @@
                             "column": 13,
                             "durationMicroseconds": 0,
                             "functionName": "goTo",
-                            "line": 353,
+                            "line": 229,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -810,7 +482,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 366,
+                            "line": 242,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -818,7 +490,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "target",
-                            "line": 360,
+                            "line": 236,
                             "message": ""
                         },
                         {
@@ -826,7 +498,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "type",
-                            "line": 363,
+                            "line": 239,
                             "message": ""
                         },
                         {
@@ -834,7 +506,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 377,
+                            "line": 253,
                             "message": ""
                         },
                         {
@@ -842,7 +514,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 378,
+                            "line": 254,
                             "message": ""
                         },
                         {
@@ -850,7 +522,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 379,
+                            "line": 255,
                             "message": ""
                         },
                         {
@@ -858,7 +530,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "bottomSource",
-                            "line": 380,
+                            "line": 256,
                             "message": "Cannot load property photo from (component in /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/CenRec.qml)::modelData with type QVariant."
                         },
                         {
@@ -866,7 +538,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 381,
+                            "line": 257,
                             "message": "Cannot load property name from (component in /home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/CenRec.qml)::modelData with type QVariant."
                         },
                         {
@@ -874,7 +546,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "count",
-                            "line": 388,
+                            "line": 264,
                             "message": "Could not find property \"count\"."
                         },
                         {
@@ -882,7 +554,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "currentIndex",
-                            "line": 389,
+                            "line": 265,
                             "message": "Could not find property \"currentIndex\"."
                         },
                         {
@@ -890,7 +562,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "onCurrentIndexChanged",
-                            "line": 391,
+                            "line": 267,
                             "message": "Could not find signal \"currentIndexChanged\"."
                         },
                         {
@@ -898,7 +570,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 385,
+                            "line": 261,
                             "message": "Could not find property \"bottom\"."
                         },
                         {
@@ -906,7 +578,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 386,
+                            "line": 262,
                             "message": "Could not find property \"horizontalCenter\"."
                         },
                         {
@@ -914,7 +586,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 396,
+                            "line": 272,
                             "message": "Cannot access value for name roomsView"
                         },
                         {
@@ -922,7 +594,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 399,
+                            "line": 275,
                             "message": "Cannot access value for name roomsView"
                         },
                         {
@@ -930,7 +602,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "onTapped",
-                            "line": 402,
+                            "line": 278,
                             "message": "Cannot access value for name cenrec"
                         },
                         {
@@ -938,7 +610,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 417,
+                            "line": 293,
                             "message": ""
                         },
                         {
@@ -946,7 +618,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 418,
+                            "line": 294,
                             "message": ""
                         },
                         {
@@ -954,7 +626,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 421,
+                            "line": 297,
                             "message": ""
                         },
                         {
@@ -962,7 +634,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 428,
+                            "line": 304,
                             "message": ""
                         },
                         {
@@ -970,7 +642,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 429,
+                            "line": 305,
                             "message": ""
                         },
                         {
@@ -978,7 +650,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 427,
+                            "line": 303,
                             "message": ""
                         },
                         {
@@ -986,7 +658,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 434,
+                            "line": 310,
                             "message": ""
                         },
                         {
@@ -994,7 +666,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "maskSource",
-                            "line": 438,
+                            "line": 314,
                             "message": ""
                         },
                         {
@@ -1002,7 +674,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 444,
+                            "line": 320,
                             "message": ""
                         },
                         {
@@ -1010,7 +682,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 443,
+                            "line": 319,
                             "message": ""
                         },
                         {
@@ -1018,7 +690,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 451,
+                            "line": 327,
                             "message": ""
                         },
                         {
@@ -1026,7 +698,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 452,
+                            "line": 328,
                             "message": ""
                         },
                         {
@@ -1034,7 +706,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 450,
+                            "line": 326,
                             "message": ""
                         },
                         {
@@ -1042,7 +714,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 464,
+                            "line": 340,
                             "message": ""
                         },
                         {
@@ -1050,7 +722,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 458,
+                            "line": 334,
                             "message": ""
                         },
                         {
@@ -1058,7 +730,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 459,
+                            "line": 335,
                             "message": ""
                         },
                         {
@@ -1066,7 +738,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "bottomMargin",
-                            "line": 460,
+                            "line": 336,
                             "message": ""
                         },
                         {
@@ -1074,7 +746,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "leftMargin",
-                            "line": 461,
+                            "line": 337,
                             "message": ""
                         },
                         {
@@ -1082,7 +754,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 462,
+                            "line": 338,
                             "message": ""
                         },
                         {
@@ -1090,7 +762,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 463,
+                            "line": 339,
                             "message": ""
                         },
                         {
@@ -1098,7 +770,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "size",
-                            "line": 476,
+                            "line": 352,
                             "message": ""
                         },
                         {
@@ -1106,7 +778,7 @@
                             "column": 15,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 477,
+                            "line": 353,
                             "message": ""
                         },
                         {
@@ -1114,7 +786,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 478,
+                            "line": 354,
                             "message": ""
                         },
                         {
@@ -1122,7 +794,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 481,
+                            "line": 357,
                             "message": ""
                         },
                         {
@@ -1130,7 +802,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 479,
+                            "line": 355,
                             "message": ""
                         },
                         {
@@ -1138,7 +810,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 480,
+                            "line": 356,
                             "message": ""
                         },
                         {
@@ -1146,7 +818,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 497,
+                            "line": 373,
                             "message": ""
                         },
                         {
@@ -1154,7 +826,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 498,
+                            "line": 374,
                             "message": ""
                         },
                         {
@@ -1162,7 +834,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 499,
+                            "line": 375,
                             "message": ""
                         },
                         {
@@ -1170,7 +842,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 505,
+                            "line": 381,
                             "message": ""
                         },
                         {
@@ -1178,7 +850,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 503,
+                            "line": 379,
                             "message": ""
                         },
                         {
@@ -1186,7 +858,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "margins",
-                            "line": 504,
+                            "line": 380,
                             "message": ""
                         },
                         {
@@ -1194,7 +866,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "sourceSize",
-                            "line": 517,
+                            "line": 393,
                             "message": ""
                         },
                         {
@@ -1202,7 +874,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 518,
+                            "line": 394,
                             "message": ""
                         },
                         {
@@ -1210,7 +882,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "preferredWidth",
-                            "line": 514,
+                            "line": 390,
                             "message": ""
                         },
                         {
@@ -1218,7 +890,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
-                            "line": 515,
+                            "line": 391,
                             "message": ""
                         },
                         {
@@ -1226,7 +898,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 516,
+                            "line": 392,
                             "message": ""
                         },
                         {
@@ -1234,7 +906,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 521,
+                            "line": 397,
                             "message": ""
                         },
                         {
@@ -1242,7 +914,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 522,
+                            "line": 398,
                             "message": ""
                         },
                         {
@@ -1250,7 +922,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 523,
+                            "line": 399,
                             "message": ""
                         },
                         {
@@ -1258,7 +930,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "sourceSize",
-                            "line": 537,
+                            "line": 413,
                             "message": ""
                         },
                         {
@@ -1266,7 +938,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 538,
+                            "line": 414,
                             "message": ""
                         },
                         {
@@ -1274,7 +946,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "preferredWidth",
-                            "line": 535,
+                            "line": 411,
                             "message": ""
                         },
                         {
@@ -1282,7 +954,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
-                            "line": 536,
+                            "line": 412,
                             "message": ""
                         },
                         {
@@ -1290,7 +962,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 541,
+                            "line": 417,
                             "message": ""
                         },
                         {
@@ -1298,7 +970,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 542,
+                            "line": 418,
                             "message": ""
                         },
                         {
@@ -1306,7 +978,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 543,
+                            "line": 419,
                             "message": ""
                         },
                         {
@@ -1314,7 +986,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 557,
+                            "line": 433,
                             "message": ""
                         },
                         {
@@ -1322,7 +994,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 558,
+                            "line": 434,
                             "message": ""
                         },
                         {
@@ -1330,7 +1002,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 559,
+                            "line": 435,
                             "message": ""
                         },
                         {
@@ -1338,7 +1010,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 565,
+                            "line": 441,
                             "message": ""
                         },
                         {
@@ -1346,7 +1018,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 565,
+                            "line": 441,
                             "message": ""
                         },
                         {
@@ -1354,7 +1026,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "sourceSize",
-                            "line": 566,
+                            "line": 442,
                             "message": ""
                         },
                         {
@@ -1362,7 +1034,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 567,
+                            "line": 443,
                             "message": ""
                         },
                         {
@@ -1370,7 +1042,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 568,
+                            "line": 444,
                             "message": "Cannot retrieve a non-object type by ID: sw"
                         },
                         {
@@ -1378,7 +1050,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 564,
+                            "line": 440,
                             "message": ""
                         },
                         {
@@ -1386,7 +1058,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 564,
+                            "line": 440,
                             "message": ""
                         },
                         {
@@ -1394,7 +1066,7 @@
                             "column": 68,
                             "durationMicroseconds": 0,
                             "functionName": "margins",
-                            "line": 564,
+                            "line": 440,
                             "message": ""
                         },
                         {
@@ -1402,7 +1074,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 574,
+                            "line": 450,
                             "message": "Could not find property \"width\"."
                         },
                         {
@@ -1410,7 +1082,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 574,
+                            "line": 450,
                             "message": "Could not find property \"height\"."
                         },
                         {
@@ -1418,7 +1090,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 575,
+                            "line": 451,
                             "message": "Could not find property \"right\"."
                         },
                         {
@@ -1426,7 +1098,7 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 575,
+                            "line": 451,
                             "message": "Could not find property \"top\"."
                         },
                         {
@@ -1434,7 +1106,7 @@
                             "column": 70,
                             "durationMicroseconds": 0,
                             "functionName": "margins",
-                            "line": 575,
+                            "line": 451,
                             "message": "Could not find property \"margins\"."
                         },
                         {
@@ -1442,7 +1114,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 589,
+                            "line": 465,
                             "message": ""
                         },
                         {
@@ -1450,7 +1122,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 590,
+                            "line": 466,
                             "message": ""
                         },
                         {
@@ -1458,7 +1130,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 591,
+                            "line": 467,
                             "message": ""
                         },
                         {
@@ -1466,7 +1138,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 596,
+                            "line": 472,
                             "message": "Cannot retrieve a non-object type by ID: slider"
                         },
                         {
@@ -1474,7 +1146,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 595,
+                            "line": 471,
                             "message": ""
                         },
                         {
@@ -1482,7 +1154,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 595,
+                            "line": 471,
                             "message": ""
                         },
                         {
@@ -1490,7 +1162,7 @@
                             "column": 68,
                             "durationMicroseconds": 0,
                             "functionName": "margins",
-                            "line": 595,
+                            "line": 471,
                             "message": ""
                         },
                         {
@@ -1498,7 +1170,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 598,
+                            "line": 474,
                             "message": ""
                         },
                         {
@@ -1506,7 +1178,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 603,
+                            "line": 479,
                             "message": "Could not find property \"left\"."
                         },
                         {
@@ -1514,7 +1186,7 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 603,
+                            "line": 479,
                             "message": "Could not find property \"right\"."
                         },
                         {
@@ -1522,7 +1194,7 @@
                             "column": 71,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 603,
+                            "line": 479,
                             "message": "Could not find property \"bottom\"."
                         },
                         {
@@ -1530,7 +1202,7 @@
                             "column": 95,
                             "durationMicroseconds": 0,
                             "functionName": "margins",
-                            "line": 603,
+                            "line": 479,
                             "message": "Could not find property \"margins\"."
                         },
                         {
@@ -1538,7 +1210,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 617,
+                            "line": 493,
                             "message": ""
                         },
                         {
@@ -1546,7 +1218,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 618,
+                            "line": 494,
                             "message": ""
                         },
                         {
@@ -1554,7 +1226,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 619,
+                            "line": 495,
                             "message": ""
                         },
                         {
@@ -1562,7 +1234,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 624,
+                            "line": 500,
                             "message": "Could not find property \"width\"."
                         },
                         {
@@ -1570,7 +1242,7 @@
                             "column": 46,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 624,
+                            "line": 500,
                             "message": "Could not find property \"height\"."
                         },
                         {
@@ -1578,7 +1250,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 627,
+                            "line": 503,
                             "message": "Could not find signal \"clicked\"."
                         },
                         {
@@ -1586,7 +1258,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 623,
+                            "line": 499,
                             "message": "Could not find property \"left\"."
                         },
                         {
@@ -1594,7 +1266,7 @@
                             "column": 58,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 623,
+                            "line": 499,
                             "message": "Could not find property \"verticalCenter\"."
                         },
                         {
@@ -1602,7 +1274,7 @@
                             "column": 93,
                             "durationMicroseconds": 0,
                             "functionName": "leftMargin",
-                            "line": 623,
+                            "line": 499,
                             "message": "Could not find property \"leftMargin\"."
                         },
                         {
@@ -1610,7 +1282,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 633,
+                            "line": 509,
                             "message": ""
                         },
                         {
@@ -1618,7 +1290,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 631,
+                            "line": 507,
                             "message": ""
                         },
                         {
@@ -1626,7 +1298,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 635,
+                            "line": 511,
                             "message": ""
                         },
                         {
@@ -1634,7 +1306,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 636,
+                            "line": 512,
                             "message": ""
                         },
                         {
@@ -1642,7 +1314,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 642,
+                            "line": 518,
                             "message": ""
                         },
                         {
@@ -1650,7 +1322,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 641,
+                            "line": 517,
                             "message": ""
                         },
                         {
@@ -1658,7 +1330,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 644,
+                            "line": 520,
                             "message": ""
                         },
                         {
@@ -1666,7 +1338,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 649,
+                            "line": 525,
                             "message": "Could not find property \"width\"."
                         },
                         {
@@ -1674,7 +1346,7 @@
                             "column": 46,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 649,
+                            "line": 525,
                             "message": "Could not find property \"height\"."
                         },
                         {
@@ -1682,7 +1354,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 652,
+                            "line": 528,
                             "message": "Could not find signal \"clicked\"."
                         },
                         {
@@ -1690,7 +1362,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 648,
+                            "line": 524,
                             "message": "Could not find property \"right\"."
                         },
                         {
@@ -1698,7 +1370,7 @@
                             "column": 60,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 648,
+                            "line": 524,
                             "message": "Could not find property \"verticalCenter\"."
                         },
                         {
@@ -1706,7 +1378,7 @@
                             "column": 96,
                             "durationMicroseconds": 0,
                             "functionName": "rightMargin",
-                            "line": 648,
+                            "line": 524,
                             "message": "Could not find property \"rightMargin\"."
                         }
                     ],

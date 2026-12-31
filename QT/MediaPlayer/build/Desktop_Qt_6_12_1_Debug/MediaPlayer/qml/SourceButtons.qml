@@ -12,17 +12,17 @@ RowLayout {
             audioSources.openFolder()
         }
     }
-            IconButton{
-                source:Theme.icon("radio")
-                onClicked:{
+    IconButton{
+        source:Theme.icon("radio")
+        onClicked:{
 
-                }
-            }
+        }
+    }
 
-     IconButton{
-                    source:Theme.icon("radio")
-                        onClicked:{
+    IconButton{
+        source:Theme.icon("podcast")
+        onClicked:{
 
-                        }
-                    }
+        }
+    }
 }

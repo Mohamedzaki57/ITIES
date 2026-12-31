@@ -39,10 +39,13 @@
     <file alias="icons/sun.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/sun.svg</file>
     <file alias="icons/video-svgrepo-com (Copy).svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/video-svgrepo-com (Copy).svg</file>
     <file alias="icons/youtube-color-svgrepo-com.svg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/icons/youtube-color-svgrepo-com.svg</file>
+    <file alias="images/aircondetioner.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/aircondetioner.jpeg</file>
     <file alias="images/home 2.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/home 2.jpeg</file>
     <file alias="images/home.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/home.jpeg</file>
+    <file alias="images/light.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/light.jpeg</file>
     <file alias="images/living.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/living.jpeg</file>
     <file alias="images/living2.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/living2.jpeg</file>
+    <file alias="images/music.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/music.jpeg</file>
     <file alias="images/sunny.jpeg">/home/mohamedzaki/Documents/ITI/CODE/ITIES/QT/SmartHome/images/sunny.jpeg</file>
   </qresource>
 </RCC>

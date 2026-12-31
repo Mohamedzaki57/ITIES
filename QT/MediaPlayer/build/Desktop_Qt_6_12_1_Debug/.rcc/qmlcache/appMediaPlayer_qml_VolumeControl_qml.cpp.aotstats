@@ -8,9 +8,9 @@
                         {
                             "codegenResult": 2,
                             "column": 13,
-                            "durationMicroseconds": 2000,
+                            "durationMicroseconds": 1000,
                             "functionName": "spacing",
-                            "line": 8,
+                            "line": 10,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -18,7 +18,7 @@
                             "column": 14,
                             "durationMicroseconds": 0,
                             "functionName": "size",
-                            "line": 10,
+                            "line": 12,
                             "message": ""
                         },
                         {
@@ -26,7 +26,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 11,
+                            "line": 13,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -34,7 +34,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 19,
+                            "line": 21,
                             "message": ""
                         },
                         {
@@ -42,7 +42,7 @@
                             "column": 15,
                             "durationMicroseconds": 0,
                             "functionName": "value",
-                            "line": 27,
+                            "line": 29,
                             "message": ""
                         },
                         {
@@ -50,7 +50,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "onMoved",
-                            "line": 28,
+                            "line": 30,
                             "message": ""
                         },
                         {
@@ -58,7 +58,7 @@
                             "column": 15,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 37,
+                            "line": 39,
                             "message": ""
                         },
                         {
@@ -66,7 +66,7 @@
                             "column": 14,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 38,
+                            "line": 40,
                             "message": ""
                         },
                         {
@@ -74,7 +74,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "preferredWidth",
-                            "line": 35,
+                            "line": 37,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -82,7 +82,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 36,
+                            "line": 38,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         }
                     ],

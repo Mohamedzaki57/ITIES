@@ -58,18 +58,16 @@ Rectangle{
               text:"22 ℃"
           }
 
-
-          Rectangle {
+          Roomc{
               Layout.fillWidth: true
-              Layout.preferredWidth: 2   // same value = equal width
+              Layout.preferredWidth: 1   // same value = equal width
               Layout.fillHeight: true
-              radius: cenRec.msize/1.5
-              color: "transparent"
-              Musicplayer{
-                  width:parent.width
-
-              }
+              radius: cenRec.msize/2
+              bottomSource:"images/aircondetioner.jpeg"
+              size:cenRec.msize
+              text:" ℃"
           }
+
 
         }
         RowLayout {
@@ -79,22 +77,30 @@ Rectangle{
         Layout.preferredHeight:2
           spacing:cenRec.msize/7
 
-            LightPanel {
+          Roomc{
+              Layout.fillWidth: true
+              Layout.preferredWidth: 1   // same value = equal width
+              Layout.fillHeight: true
+              radius: cenRec.msize/2
+              bottomSource:"images/music.jpeg"
+              size:cenRec.msize
+          }
 
-                Layout.fillWidth:true
-                Layout.fillHeight:true
-                Layout.preferredWidth: 1
-
-            }
-          Repeater {
-              model: 2
-              Rectangle {
-                  Layout.fillWidth: true
-                  Layout.preferredWidth: 1     // same value = equal width
-                  Layout.fillHeight: true
-                  radius: cenRec.msize/1.5
-                  color:"transparent"//"#ff808080"
-              }
+          Roomc{
+              Layout.fillWidth: true
+              Layout.preferredWidth: 1   // same value = equal width
+              Layout.fillHeight: true
+              radius: cenRec.msize/2
+              bottomSource:"images/light.jpeg"
+              size:cenRec.msize
+          }
+          Roomc{
+              Layout.fillWidth: true
+              Layout.preferredWidth: 1   // same value = equal width
+              Layout.fillHeight: true
+              radius: cenRec.msize/2
+              bottomSource:"images/music.jpeg"
+              size:cenRec.msize
           }
 
         }
@@ -141,137 +147,6 @@ Rectangle{
             ListElement { name: "Gaming";  on: false; level: 100 }
         }
 
-        ColumnLayout {
-            anchors.fill: parent
-            anchors.margins: panel.height/40
-            spacing:panel.height/40
-
-            Text {
-                Layout.alignment:Qt.AlignHCenter
-                text: "Light Control"
-                color: "#b89eb4"
-                font.pixelSize: panel.width/15
-                font.weight: Font.Bold
-            }
-
-
-                Repeater {
-                    model: lightsModel
-
-                    LightModule {
-                        required property int index
-                        required property string name
-                        required property bool on
-                        required property int level
-
-                        Layout.fillWidth: true
-                        Layout.fillHeight: true
-                        Layout.preferredWidth: 1
-                        Layout.preferredHeight: 1
-
-                        lightOn: on
-                        onToggled: (v) => lightsModel.setProperty(index, "on", v)
-                        onLevelMoved: (v) => lightsModel.setProperty(index, "level", v)
-                    }
-                }
-            }
-        }
-
-    /////////////////////////////////
-
-
-    component LightModule:Rectangle {
-        id: module
-
-        property string name: "Light Control"
-        property bool lightOn: false
-        property int level: 50
-        property color colorB: "#E8C98A"
-
-        signal toggled(bool on)
-        signal levelMoved(int level)
-
-        radius: module.height/4
-        color: "#22FFFFFF"
-        border.width: 1
-        border.color: lightOn ? module.colorB : "#33FFFFFF"
-        Behavior on border.color { ColorAnimation { duration: 150 } }
-
-        ColumnLayout {
-            anchors.fill: parent
-            anchors.margins: parent.height/30
-            spacing: parent.height/30
-
-            // Name + switch
-            RowLayout {
-                id:rowModule
-                Layout.fillWidth: true
-                Layout.fillHeight:true
-                Text {
-                    Layout.preferredWidth: rowModule.width/1.5
-                    text: module.name
-                    color: module.colorB
-                    font.pixelSize: rowModule.height/2
-                    font.weight: Font.DemiBold
-                    // elide: Text.ElideRight
-                }
-
-                Switch {
-                    id: sw
-                    checked: module.lightOn
-                    onToggled: module.toggled(checked)
-                    Layout.preferredWidth: rowModule.width/4
-                    Layout.fillHeight:true
-                    indicator: Rectangle {
-                        width: sw.width
-                        height: sw.height
-                        radius:height / 2
-                        color: sw.checked ? module.colorB : "#55FFFFFF"
-                        Behavior on color { ColorAnimation { duration: 150 } }
-
-                        Rectangle {
-                            anchors.verticalCenter:parent.verticalCenter
-                            width: parent.width*0.4;
-                            height: parent.height* 0.65;
-                            radius: parent.height* 0.65
-                            x: parent.width-widtM
-                            color: "white"
-                            Behavior on x { NumberAnimation { duration: 150 } }
-                        }
-                    }
-                }
-            }
-
-            // Slider + value
-            RowLayout {
-                id:sRowLight
-                Layout.fillWidth:true
-                Layout.fillHeight:true
-                spacing: sRowLight.height/3
-
-                MySlider {
-                    Layout.preferredWidth:sRowLight.width/1.3
-                    Layout.fillHeight:true
-                    size:sRowLight.width/1.3
-                    enabled: module.lightOn
-                    opacity: module.lightOn ? 1.0 : 0.4
-                    fillColor: module.colorB
-                    from: 0
-                    to: 100
-                    value: module.level
-                    onMoved: module.levelMoved(Math.round(value))
-                }
-
-                Text {
-                    Layout.preferredWidth: sRowLight.width/2.7
-                    Layout.fillHeight:true
-                    horizontalAlignment: Text.AlignRight
-                    text: module.level + "%"
-                    color: module.colorB
-                    font.pixelSize:  sRowLight.height/7
-                }
-            }
-        }
     }
 //////////////////////////////slidar///////////
       component MySlider:Slider {

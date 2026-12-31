@@ -7,7 +7,8 @@ RowLayout {
     spacing:Theme.dp(15)
     Image{
         source:(nowPlaying.player.audioImg)!==""
-              ?nowPlaying.player.audioImg:Theme.icon("media")
+               ?nowPlaying.player.audioImg:Theme.icon("media")
+
         Layout.preferredWidth:Theme.iconSize
         Layout.preferredHeight:Theme.iconSize
         sourceSize.height:Theme.iconSize
@@ -25,11 +26,33 @@ RowLayout {
             font.pixelSize:Theme.dp(20)
             wrapMode:Text.Wrap
             color:Theme.textColor
-            visible:!text===""
+            visible:text!==""
 
 
         }
 
+        Text{
+            Layout.fillWidth:true
+            text:qsTr(nowPlaying.player.audioAuthor)
+            font.weight:Font.DemiBold
+            font.pixelSize:Theme.dp(18)
+            wrapMode:Text.Wrap
+            color:Theme.textColor
+            visible:text!==""
+
+
+        }
+        Text{
+            Layout.fillWidth:true
+            text:qsTr(nowPlaying.player.audioAlbum)
+            font.weight:Font.DemiBold
+            font.pixelSize:Theme.dp(18)
+            wrapMode:Text.Wrap
+            color:Theme.textColor
+            visible:text!==""
+
+
+        }
 
         Text{
             Layout.fillWidth:true
@@ -38,7 +61,7 @@ RowLayout {
             font.pixelSize:Theme.dp(18)
             wrapMode:Text.Wrap
             color:Theme.textColor
-            visible:!text===""
+            visible:text!==""
 
 
         }

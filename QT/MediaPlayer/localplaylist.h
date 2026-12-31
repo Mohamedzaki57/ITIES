@@ -3,6 +3,7 @@
 
 #include <QObject>
 #include <QQmlEngine>
+#include<QTimer>
 #include "playbacksource.h"
 class LocalPlaylist : public PlaybackSource
 {
@@ -39,8 +40,10 @@ signals:
 private:
     QStringList m_files;
     int m_index=-1;
+    int m_brokenInRow=0;
+    QTimer *m_skipTimer;
     void moveTo(int index ,Start start);
-
+    void skip();
 
     // PlaybackSource interface
 

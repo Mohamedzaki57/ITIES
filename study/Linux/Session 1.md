@@ -29,7 +29,7 @@ Hardware: CPU, MMU, RAM, devices
 - Syscall : a program's request to the kernel , such as `open` , `read` , `write` or fork . the CPU switches to kernel mofe , then returns 
 
 
-**IPC : how processes communicate
+**IPC**: how processes communicate
 
 | Method          | Idea                                | Note                                  |
 | --------------- | ----------------------------------- | ------------------------------------- |
@@ -44,7 +44,7 @@ now we have alot of processes , **The first  user process (systemd) , first** **
 **SOC: system on ship** 
 
 
-![HOW WORK|379](CPU.png)this is how the cpu connect with the programs and make what we need
+![HOW WORK|379](../Files/CPU.png)this is how the cpu connect with the programs and make what we need
 
 ### 2. **Linux** : is only the kernel (do six jobs)
          1. Processes management 

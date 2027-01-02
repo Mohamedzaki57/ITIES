@@ -44,7 +44,7 @@ now we have alot of processes , **The first  user process (systemd) , first** **
 **SOC: system on ship** 
 
 
-![HOW WORK|379](../Files/CPU.png)this is how the cpu connect with the programs and make what we need
+![HOW WORK|379](../CPU.png)this is how the cpu connect with the programs and make what we need
 
 ### 2. **Linux** : is only the kernel (do six jobs)
          1. Processes management 
@@ -96,7 +96,7 @@ is an **IEEE Standard** :interfaces a Unix-like system :functions such as `open`
 -  **API** : system cals and library functions 
 -  **shell**:  behavior and standard Utilities (`ls`,`grep`,...)
 any code write with **POSIX** is easier to move between **Unix-like systems**:(compiles on Linux , BSD , macOS )  with few changes or no change 
-![POSIXFUNCEXMP|554](posix.png)
+![POSIXFUNCEXMP|554](../Files/images/posix.png)
 
 ##### 2. C standard : (glibc)in Linux
 - Generic accross multiple OS (POSIX, win) is wrapper for POSIX 
